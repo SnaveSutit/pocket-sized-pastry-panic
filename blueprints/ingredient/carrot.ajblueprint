@@ -12,11 +12,11 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/carrot",
+		"collection": "./ingredients.bpcollection",
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
 		"data_pack": "../../datapacks/animated_java",
-		"on_summon_function": "function gameplay:ingredient/summon/carrot.as_root",
-		"collection": "./ingredients.bpcollection"
+		"on_summon_function": "function gameplay:ingredient/summon/carrot.as_root"
 	},
 	"elements": [
 		{
@@ -633,8 +633,8 @@
 	"textures": [
 		{
 			"name": "carrot.png",
-			"path": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/carrot.png",
-			"relative_path": "../../../../../../../../var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/carrot.png",
+			"path": "C:\\Users\\User\\Downloads\\carrot.png",
+			"relative_path": "../../../../../../Downloads/carrot.png",
 			"folder": "item",
 			"namespace": "temp",
 			"id": "0",
@@ -688,7 +688,7 @@
 			"override": false,
 			"length": 1.2,
 			"snapping": 20,
-			"selected": false,
+			"selected": true,
 			"saved": true,
 			"path": "",
 			"scope": 0,
@@ -918,7 +918,7 @@
 			"override": false,
 			"length": 0.6,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,
