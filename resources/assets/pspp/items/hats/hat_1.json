@@ -1,7 +1,15 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "pspp:item/hats/hat_1",
-    "tints": [{ "type": "minecraft:constant", "value": 12632260 }]
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "pspp:item/hats/hat_1"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "pspp:item/hats/ears"
+      }
+    ]
   }
 }

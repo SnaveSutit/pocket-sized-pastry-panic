@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "pspp:outfit_5"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "pspp:outfit_5"
+      }
+    ]
+  }
+}

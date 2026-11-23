@@ -7,9 +7,9 @@
 	},
 	"elements": [
 		{
-			"from": [3.4, 0, 3.65],
-			"to": [12.6, 4.6, 12.85],
-			"rotation": {"angle": 7.5, "axis": "x", "origin": [8, 2.4, 8.25]},
+			"from": [3.4, 9, 3.65],
+			"to": [12.6, 13.6, 12.85],
+			"rotation": {"angle": 7.5, "axis": "x", "origin": [8, 11.4, 8.25]},
 			"faces": {
 				"north": {"uv": [11.5, 8.5, 16, 11], "texture": "#0"},
 				"east": {"uv": [11.5, 8.5, 16, 11], "texture": "#0"},
@@ -20,9 +20,9 @@
 		},
 		{
 			"name": "cube inverted",
-			"from": [13, 5, 13.25],
-			"to": [3, 0, 3.25],
-			"rotation": {"angle": 7.5, "axis": "x", "origin": [8, 2.4, 8.25]},
+			"from": [13, 14, 13.25],
+			"to": [3, 9, 3.25],
+			"rotation": {"angle": 7.5, "axis": "x", "origin": [8, 11.4, 8.25]},
 			"faces": {
 				"north": {"uv": [0, 16, 5, 13.5], "texture": "#0"},
 				"east": {"uv": [0, 16, 5, 13.5], "texture": "#0"},
@@ -33,9 +33,9 @@
 			}
 		},
 		{
-			"from": [3, 0, 3.25],
-			"to": [13, 5, 13.25],
-			"rotation": {"angle": 7.5, "axis": "x", "origin": [8, 2.4, 8.25]},
+			"from": [3, 9, 3.25],
+			"to": [13, 14, 13.25],
+			"rotation": {"angle": 7.5, "axis": "x", "origin": [8, 11.4, 8.25]},
 			"faces": {
 				"north": {"uv": [0, 13.5, 5, 16], "texture": "#0"},
 				"east": {"uv": [0, 13.5, 5, 16], "texture": "#0"},
@@ -48,7 +48,6 @@
 	],
 	"display": {
 		"head": {
-			"translation": [0, 15.5, 0],
 			"scale": [1.75, 1.75, 1.75]
 		}
 	}
