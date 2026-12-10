@@ -15,6 +15,15 @@
 				"east": {"uv": [0, 10.5, 16, 16], "rotation": 90, "texture": "#0"},
 				"west": {"uv": [0, 16, 16, 10.5], "rotation": 90, "texture": "#0"}
 			}
+		},
+		{
+			"from": [0, 0, 15.9],
+			"to": [16, 32, 15.9],
+			"light_emission": 1,
+			"rotation": {"angle": 0, "axis": "x", "origin": [16, 0, 11.9]},
+			"faces": {
+				"north": {"uv": [0, 10, 0.5, 10.5], "texture": "#0"}
+			}
 		}
 	]
 }
