@@ -281,14 +281,12 @@ function on_attack {
 
 
 predicate on_ground {
-	"type": "entity_properties",
-	"entity": "this",
-	"predicate": {
-		"minecraft:vehicle": {
-			"minecraft:vehicle": {
-				"minecraft:flags": {
-					"is_on_ground": true
-				}
+	type: entity_properties,
+	entity: this,
+	predicate: {
+		vehicle: {
+			vehicle: {
+				flags: { is_on_ground: true }
 			}
 		}
 	}

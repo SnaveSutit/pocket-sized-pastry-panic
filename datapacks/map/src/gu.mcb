@@ -12,7 +12,7 @@ item_modifier entity_uuid {
 	"type": "minecraft:set_name",
 	"entity": "this",
 	"target": "item_name",
-	"name": {"selector": "@s"}
+	"name": { "selector": "@s" }
 }
 
 function generate {
