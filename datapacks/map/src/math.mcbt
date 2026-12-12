@@ -111,7 +111,7 @@ template vector2 {
 }
 
 #> Binary searches the entity's `minecraft:movement` <field> (blocks/second × 1000) and returns it
-#> floored to <step>, clamped to <min>..<max>. Costs ~log2((max - min) / step) predicate checks.
+# floored to <step>, clamped to <min>..<max>. Costs ~log2((max - min) / step) predicate checks.
 template movement_search {
 	with field:word min:int max:int step:int {
 		<%%
