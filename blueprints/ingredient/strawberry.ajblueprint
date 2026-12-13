@@ -2,7 +2,7 @@
 	"meta": {
 		"format": "animated-java:format/blueprint",
 		"format_version": "1.11.0",
-		"uuid": "427652a0-f766-69e0-b60d-7a9724fb1c55",
+		"uuid": "653d9867-46fa-d9ce-3472-f4b3423b17a0",
 		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\ingredient\\strawberry.ajblueprint",
 		"last_used_blueprint_id": "pspp:ingredient/strawberry"
 	},
@@ -12,11 +12,11 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/strawberry",
+		"collection": "./ingredients.bpcollection",
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
 		"data_pack": "../../datapacks/animated_java",
-		"on_summon_function": "function gameplay:ingredient/summon/strawberry.as_root",
-		"collection": "./ingredients.bpcollection"
+		"on_summon_function": "function gameplay:ingredient/summon/strawberry.as_root"
 	},
 	"elements": [
 		{
@@ -2076,7 +2076,7 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": false,
+			"isOpen": true,
 			"primary_selected": false
 		}
 	],
@@ -2087,7 +2087,7 @@
 			"children": [
 				{
 					"uuid": "679500dc-1ded-2cdb-11aa-b166dc0aa36e",
-					"isOpen": false,
+					"isOpen": true,
 					"children": [
 						"8daba8e3-a4ee-6e33-838c-960ae693ba69",
 						"41e973b0-d2d3-424e-f791-7f12764c0354",
@@ -2425,7 +2425,7 @@
 			"override": false,
 			"length": 0.6,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,

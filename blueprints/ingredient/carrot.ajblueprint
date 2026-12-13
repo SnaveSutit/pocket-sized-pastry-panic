@@ -688,7 +688,7 @@
 			"override": false,
 			"length": 1.2,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,

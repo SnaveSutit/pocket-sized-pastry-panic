@@ -12,13 +12,13 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/chocolate",
+		"collection": "./ingredients.bpcollection",
 		"render_box": [48, 48],
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
 		"preview_resource_packs": [],
 		"data_pack": "../../datapacks/animated_java",
-		"on_summon_function": "function gameplay:ingredient/summon/chocolate.as_root",
-		"collection": "./ingredients.bpcollection"
+		"on_summon_function": "function gameplay:ingredient/summon/chocolate.as_root"
 	},
 	"elements": [
 		{
@@ -683,7 +683,7 @@
 			"override": false,
 			"length": 0.6,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,
