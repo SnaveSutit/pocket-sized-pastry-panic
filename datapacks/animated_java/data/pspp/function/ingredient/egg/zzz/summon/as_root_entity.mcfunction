@@ -13,20 +13,22 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "pspp:ingredient/egg"
-data modify storage animated_java:temp entry.data.rig_hash set value "a3a117000dd245b589a992788524c89fe061ac5fc5e35ff01c06f89264ca175d"
+data modify storage animated_java:temp entry.data.rig_hash set value "966dfb42c82bb029f8313875be66baf0df9265e0115673847dca5c9890a63c8b"
 tp @s ~ ~ ~ ~ ~
 summon minecraft:interaction ^0 ^0.0156 ^0 { Tags:["aj.global.entity","aj.global.interaction","aj.global.node","aj.global.node.hitbox","aj.global.root.child","aj.global.root.child.interaction","aj.new","pspp.ingredient.egg.entity","pspp.ingredient.egg.interaction","pspp.ingredient.egg.interaction.hitbox","pspp.ingredient.egg.node","pspp.ingredient.egg.node.hitbox"], response: true, width: 2.3125f, height: 2.5625f, }
 execute as @n[ type=minecraft:interaction, tag=pspp.ingredient.egg.interaction.hitbox, tag=aj.new, distance=..1 ] run function pspp:ingredient/egg/zzz/summon/as_interaction/hitbox
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.hitbox set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.interactions.hitbox.uuid set from storage animated_java:gu out
-execute on passengers if entity @s[tag=pspp.ingredient.egg.node.root] run function pspp:ingredient/egg/zzz/summon/as_node/root
+execute on passengers if entity @s[tag=pspp.ingredient.egg.node.rotate] run function pspp:ingredient/egg/zzz/summon/as_node/rotate
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.root set from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.rotate set from storage animated_java:gu out
 # Data Manager: Write
 function animated_java:global/data_manager/write with storage animated_java:temp args
 function pspp:ingredient/egg/zzz/set_default_pose
 execute if data storage animated_java:temp args.variant run function pspp:ingredient/egg/zzz/summon/zzz/variant_arg/no_variants_warning
+execute if score #success aj.i matches 0 run return fail
+execute if data storage animated_java:temp args.animation run function pspp:ingredient/egg/zzz/summon/animation_arg/process with storage animated_java:temp args
 execute if score #success aj.i matches 0 run return fail
 execute on passengers run rotate @s ~ ~
 data modify entity @s teleport_duration set value 1

@@ -13,20 +13,22 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "pspp:ingredient/strawberry"
-data modify storage animated_java:temp entry.data.rig_hash set value "798c7ec33fecc05f2d5a2e5dd0856db1c564a0379fc8a9c3d88fb82d4912d906"
+data modify storage animated_java:temp entry.data.rig_hash set value "db195adaba63691975ff240f4a1b651986f4f0ff3928677691d11604f2b082cb"
 tp @s ~ ~ ~ ~ ~
-summon minecraft:interaction ^0 ^0.0156 ^0 { Tags:["aj.global.entity","aj.global.interaction","aj.global.node","aj.global.node.hitbox","aj.global.root.child","aj.global.root.child.interaction","aj.new","pspp.ingredient.strawberry.entity","pspp.ingredient.strawberry.interaction","pspp.ingredient.strawberry.interaction.hitbox","pspp.ingredient.strawberry.node","pspp.ingredient.strawberry.node.hitbox"], response: true, width: 2.3125f, height: 2.5625f, }
+summon minecraft:interaction ^0 ^0.0125 ^0 { Tags:["aj.global.entity","aj.global.interaction","aj.global.node","aj.global.node.hitbox","aj.global.root.child","aj.global.root.child.interaction","aj.new","pspp.ingredient.strawberry.entity","pspp.ingredient.strawberry.interaction","pspp.ingredient.strawberry.interaction.hitbox","pspp.ingredient.strawberry.node","pspp.ingredient.strawberry.node.hitbox"], response: true, width: 2f, height: 2f, }
 execute as @n[ type=minecraft:interaction, tag=pspp.ingredient.strawberry.interaction.hitbox, tag=aj.new, distance=..1 ] run function pspp:ingredient/strawberry/zzz/summon/as_interaction/hitbox
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.hitbox set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.interactions.hitbox.uuid set from storage animated_java:gu out
-execute on passengers if entity @s[tag=pspp.ingredient.strawberry.node.root] run function pspp:ingredient/strawberry/zzz/summon/as_node/root
+execute on passengers if entity @s[tag=pspp.ingredient.strawberry.node.rotate] run function pspp:ingredient/strawberry/zzz/summon/as_node/rotate
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.root set from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.rotate set from storage animated_java:gu out
 # Data Manager: Write
 function animated_java:global/data_manager/write with storage animated_java:temp args
 function pspp:ingredient/strawberry/zzz/set_default_pose
 execute if data storage animated_java:temp args.variant run function pspp:ingredient/strawberry/zzz/summon/zzz/variant_arg/no_variants_warning
+execute if score #success aj.i matches 0 run return fail
+execute if data storage animated_java:temp args.animation run function pspp:ingredient/strawberry/zzz/summon/animation_arg/process with storage animated_java:temp args
 execute if score #success aj.i matches 0 run return fail
 execute on passengers run rotate @s ~ ~
 data modify entity @s teleport_duration set value 1

@@ -97,6 +97,8 @@ function tick {
 function mount_physics {
 	REPEAT(config.driven.ingredients) as ingredient {
 		if entity @s[tag=pspp.ingredient.<%ingredient.id%>] run return run {
+			function pspp:ingredient/<%ingredient.id%>/animations/idle/play_exclusive
+
 			summon interaction ~ ~ ~ { \
 				Tags:['pspp.ingredient', 'pspp.ingredient.physics_height_adjust', 'pspp.new'], \
 				width: 0f, height: <%ingredient.height_offset%>f, \
@@ -140,6 +142,10 @@ function mount_physics {
 #
 # Expects to be run as the root entity of the ingredient.
 function dismount_physics {
+	REPEAT(config.driven.ingredients) as ingredient {
+		if entity @s[tag=pspp.ingredient.<%ingredient.id%>] run \
+			function pspp:ingredient/<%ingredient.id%>/animations/carry/play_exclusive
+	}
 	# Height adjustment interaction
 	on vehicle run {
 		# Dismount root before killing or teleporting.

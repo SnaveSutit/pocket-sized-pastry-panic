@@ -4,5 +4,7 @@ execute unless score @s aj.is_rig_loaded matches 1 run function animated_java:gl
 execute store result storage animated_java:temp args.id int 1 run scoreboard players get @s aj.id
 # Data Manager: Read
 function animated_java:global/data_manager/read with storage animated_java:temp args
+execute if entity @s[tag=pspp.ingredient.chocolate.animation.idle.playing] run function pspp:ingredient/chocolate/animations/idle/zzz/on_tick
+execute if entity @s[tag=pspp.ingredient.chocolate.animation.carry.playing] run function pspp:ingredient/chocolate/animations/carry/zzz/on_tick
 function pspp:ingredient/chocolate/root/on_tick/transform_floating_entities
 execute on passengers run rotate @s ~ ~

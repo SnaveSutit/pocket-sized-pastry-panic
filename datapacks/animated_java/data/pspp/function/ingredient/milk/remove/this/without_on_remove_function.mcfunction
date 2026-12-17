@@ -6,6 +6,6 @@ execute store result storage animated_java:temp args.id int 1 run scoreboard pla
 function animated_java:global/data_manager/read with storage animated_java:temp args
 data modify storage animated_java:temp args.uuid set from storage animated_java:temp entry.data.uuids_by_name.hitbox
 function animated_java:global/remove/entity_stack_by_uuid with storage animated_java:temp args
-execute unless data storage animated_java:temp {entry:{data:{rig_hash: 'd202d0703f1b233c9f1f9fa9a40ee2a4976b47562d6fca5be8da2a9921db46b7'}}} run function animated_java:global/remove/outdated_rig
+execute unless data storage animated_java:temp {entry:{data:{rig_hash: 'b45aeeb6311b189ac6537f6d7f108bf47fe9c57e3b4af55a29d580637bb9c60d'}}} run function animated_java:global/remove/outdated_rig
 function pspp:ingredient/milk/remove/this/zzz/0 with storage animated_java:temp entry.data.uuids_by_name
 function animated_java:global/remove/entity_stack
