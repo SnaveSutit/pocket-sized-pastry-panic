@@ -2,22 +2,40 @@ import ../score.mcbt
 import ../execute.mcbt
 
 function summon {
-	summon nautilus ~ ~ ~ { \
-		Tags: ['pspp.mouselift', 'pspp.mouselift.main', 'pspp.new'], \
-		CustomName: {text: 'A real mouse, I swear!'}, \
-		Invulnerable: true, \
-		PersistenceRequired: true, \
-		Silent: true, \
-		DeathLootTable: 'minecraft:empty', \
-	}
-	as @e[type=nautilus,tag=pspp.new,distance=..1,limit=1] {
-		attribute @s minecraft:bounciness base set 0
-		attribute @s minecraft:gravity base set 0.1
-		attribute @s minecraft:scale base set 3
-		attribute @s minecraft:friction_modifier base set 2
-		attribute @s minecraft:knockback_resistance base set 1
-		attribute @s minecraft:movement_speed base set -1
-		attribute @s minecraft:jump_strength base set 0
+	execute rotated ~90 0 run function pspp:npc/mouselift/summon {args:{}}
+	execute as @e[type=minecraft:item_display,tag=pspp.new,tag=pspp.npc.mouselift.root,limit=1,distance=..1] run {
+		tag @s remove pspp.new
+
+		summon minecraft:interaction ~ ~ ~ { \
+			Tags: ['pspp.mouselift', 'pspp.mouselift.offset', 'pspp.new'], \
+			width: 0f, height: -3.4f, \
+		}
+		ride @s mount @e[type=minecraft:interaction,tag=pspp.new,distance=..1,limit=1]
+		on vehicle {
+			tag @s remove pspp.new
+
+			summon minecraft:nautilus ~ ~ ~ { \
+				Tags: ['pspp.mouselift', 'pspp.mouselift.main', 'pspp.new'], \
+				Invulnerable: true, \
+				Silent: true, \
+				PersistenceRequired: true, \
+				DeathLootTable: "minecraft:empty", \
+			}
+			ride @s mount @e[type=minecraft:nautilus,tag=pspp.new,distance=..1,limit=1]
+			on vehicle {
+				tag @s remove pspp.new
+
+				effect give @s minecraft:invisibility infinite 0 true
+
+				attribute @s minecraft:bounciness base set 0
+				attribute @s minecraft:gravity base set 0.1
+				attribute @s minecraft:scale base set 3
+				attribute @s minecraft:friction_modifier base set 2
+				attribute @s minecraft:knockback_resistance base set 1
+				attribute @s minecraft:movement_speed base set -1
+				attribute @s minecraft:jump_strength base set 0
+			}
+		}
 	}
 }
 
@@ -27,35 +45,30 @@ function setup {
 
 function teardown {
 	kill @e[tag=pspp.mouselift]
+	function pspp:npc/mouselift/remove/all
 }
 
 function tick minecraft:tick {
 	add #pspp.mouselift.move_timer v 1
-	if score #pspp.mouselift.move_timer v matches 3.. run function ./move
+	if score #pspp.mouselift.move_timer v matches 1.. run function ./move
 }
 
 function move {
 	set #pspp.mouselift.move_timer v 0
 
-	as @e[type=nautilus,tag=pspp.mouselift.main] {
+	as @e[type=minecraft:nautilus,tag=pspp.mouselift.main] {
 		set #input.all v 0
 
-		on passengers {
-			at @s run function math:get_input_relative_look_vector2d
-
-			op #input.all v = #input.backward v
-			op #input.all v += #input.forward v
-			op #input.all v += #input.left v
-			op #input.all v += #input.right v
-		}
+		on passengers on passengers run function pspp:npc/mouselift/as_locator {name: seat, \
+			command: 'execute on passengers run function gameplay:mouselift/move/gather_player_input'}
 
 		if score #input.all v matches 1.. {
 			# Loaded Speed
-			store result entity @s[tag=pspp.mouselift.loaded] Motion[0] double 0.00075 run get #output.vector.x i
-			store result entity @s[tag=pspp.mouselift.loaded] Motion[2] double 0.00075 run get #output.vector.z i
+			store result entity @s[tag=pspp.mouselift.loaded] Motion[0] double 0.00025 run get #output.vector.x i
+			store result entity @s[tag=pspp.mouselift.loaded] Motion[2] double 0.00025 run get #output.vector.z i
 			# Empty Speed
-			store result entity @s[tag=!pspp.mouselift.loaded] Motion[0] double 0.001 run get #output.vector.x i
-			store result entity @s[tag=!pspp.mouselift.loaded] Motion[2] double 0.001 run get #output.vector.z i
+			store result entity @s[tag=!pspp.mouselift.loaded] Motion[0] double 0.0005 run get #output.vector.x i
+			store result entity @s[tag=!pspp.mouselift.loaded] Motion[2] double 0.0005 run get #output.vector.z i
 		}
 
 		execute \
@@ -72,5 +85,50 @@ function move {
 			facing ^ ^ ^-1 \
 			positioned as @s \
 		run rotate @s ~ 0
+	}
+}
+
+dir move {
+	function gather_player_input {
+		at @s run function math:get_input_relative_look_vector2d
+
+		op #input.all v = #input.backward v
+		op #input.all v += #input.forward v
+		op #input.all v += #input.left v
+		op #input.all v += #input.right v
+	}
+}
+
+
+function on_interact {
+	execute on target run tag @s add pspp.mouselift.interacted
+
+	set #check v 0
+	execute on target if predicate gameplay:mouselift/riding_mouselift run set #check v 1
+	if score #check v matches 0 run {
+		function animated_java:global/as_root { \
+			command:'function pspp:npc/mouselift/as_locator {name: seat, command: "ride @p[tag=pspp.mouselift.interacted] mount @s"}'}
+	}
+	if score #check v matches 1 run {
+		say riding
+	}
+
+	execute on target run tag @s remove pspp.mouselift.interacted
+}
+
+function on_attack {
+}
+
+predicate riding_mouselift {
+	type: entity_properties
+	entity: this
+	predicate: {
+		vehicle: {
+			entity_tags: {
+				all_of: [
+					pspp.npc.mouselift.locator.seat
+				]
+			}
+		}
 	}
 }
