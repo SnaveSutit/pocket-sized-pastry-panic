@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"format": "animated-java:format/blueprint",
-		"format_version": "1.11.0",
+		"format_version": "1.12.0",
 		"uuid": "7e794f59-a7c1-5181-d586-445522ceb928",
-		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\ingredient\\lemon.ajblueprint",
+		"save_location": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/blueprints/ingredient/lemon.ajblueprint",
 		"last_used_blueprint_id": "pspp:ingredient/lemon"
 	},
 	"resolution": {
@@ -12,11 +12,11 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/lemon",
+		"collection": "./ingredients.bpcollection",
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
 		"data_pack": "../../datapacks/animated_java",
-		"on_summon_function": "function gameplay:ingredient/summon/lemon.as_root",
-		"collection": "./ingredients.bpcollection"
+		"on_summon_function": "function gameplay:ingredient/summon/lemon.as_root"
 	},
 	"elements": [
 		{
@@ -1781,7 +1781,12 @@
 				"variants": {}
 			},
 			"itemModelProperties": {
-				"tints": []
+				"tints": [
+					{
+						"type": "minecraft:constant",
+						"value": 12632260
+					}
+				]
 			},
 			"children": [],
 			"reset": false,
@@ -1789,7 +1794,7 @@
 			"mirror_uv": false,
 			"autouv": 0,
 			"isOpen": false,
-			"primary_selected": false
+			"primary_selected": true
 		}
 	],
 	"outliner": [
@@ -1847,7 +1852,7 @@
 		{
 			"name": "lemon.png",
 			"path": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/lemon.png",
-			"relative_path": "../../../../../../../../var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/lemon.png",
+			"relative_path": "../../resources/assets/temp/textures/item/lemon.png",
 			"folder": "item",
 			"namespace": "temp",
 			"id": "0",
@@ -1873,11 +1878,12 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
+			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,
 			"internal": true,
-			"saved": false,
+			"saved": true,
 			"uuid": "268ea775-d808-e4db-1d2c-5628c0098cbd",
 			"source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAE1ElEQVR4AeybTYscVRSG77RxxsxABpJhUDGDGBAToqIMKP4D8wMEF2516cKFv8GFC7du3btTcSlEFJRAPkhCYLJoAgmTD+gJ6WQmH5V+in6LW6eququ6u+pWOh3yzrn33PN133O6asJkOu4l/9MaAn7/7nTko6m+jCRABU1aTFl/7GyOPJ21mcW+kAC/AH9dNqnv46/L+jdlV0hAUwWEzrMgIK8Dl356P9raWnI+0OXZ5umw9X1Zo8uzRXfmx0tLSB95Ov98VuvWTAAX9jGrC46LkyFAnVo9+tSBI+++6oRxwTjv/vFxJHskujajU6U4LlfF3tqKXKsPuc8QQNfBrIoilo9ZxZ1VnBQB1385FU0TeNoJmSb3pL4pAg5tvOYsbOCql1Q8xanqL7+6ZIqAupK0OW5CwLSdsf5P7jxyQJe3kyB9aJkQUKUQe9kqvthO60+MSWH9CgnYu/bYAetQdn/svSMOlLUPZVdIQKiCms4bE5A3ksc/W3NgfWPZARV2eLXjwO2/tpNXJmt0Pg76TxyQn5V5Oa1NE/uYgCYStTVHhgB10RbMFIDl1UNOkI32SKvDBxTFlX0omSEgVCGh8sYE0CGBLoKV9aPOR9kC8QW9OwcOyA8d0CSQT2chZUxAyAJC544J8Dut9e7OLQdUoPSS0hfJzROvO2DPmQJAHHsWYt95dO1M8jqrWkDvv08jUNVP9tPkVoxpZTwBqSArbzk3AN0D+717DqRsBhs66GOgSv3FB6SULdxkCWhhkXWWVEzAYAqYhJXNDxxgncGIyngDAGuiqbH6UPtiAkJV1HDeDp9ToLz7uxcc0D6R+zecG2D38v8OsE7OchY8P4A94s0CyAnsedP7uZ+AcYRmCEg+o4Nux12WHEaiq2C4TQT/8gNS0F2gvSS+QPvQMkNA6IKazl9IAN0DZQt62H/mwDh7YoJxdk2dFxLQVAGh8yQE0BUfvMOBdCrU7qXfPLXtgPYvikwIeFEKnnWdHboMeIL74EkNlNB2nnd5CsPvDxRDflbqnJzAnje9X0zA1ufnlmCdJzhgDWzH6ZYPbPAFrAVigLtX9xyQXp2/3+07gN76omsaiwmwjNM94Hebtez4eZ+Qp9PZm5+87QC+gK4D+bRFLiaATqhrvkTvg58TAl83aq03RJENuYrOmtQvJqCIbTrkg//xBYrsrV6+Vt+2fTwB73x1OX4VVinO9/HXZWNM4lMmdlWbmIBRTv17rzjA5x+wBtYHnQ+dt30SxhKgi8yrTAhgJP0Oap138dPfXsx8ZKxO/nmSXHlxm9b9euuLKCGg6eSh83F5aqiNgG43coAkbcM3fx+P/tz5Jy4rRYAd49jCfBllM+pMYcrYyLYOyeWJ++/ZPffbhbMuRQAHAt0D2leV/I4AqOpXp/2HP6xHve5jx+XJ8+Dus2ICMJgnnPz6jYj7XOk+RMRgnZkAjSjdA7Hl8IvOhttcYW2YIoCxPUPXJA52VjPpMgRkLOZUITJyCaBTdM0HurJcYCtf+aDTOoS88vPN+HsXXVw15BKgw3mVIuHk1uGX5yFIM5dP9BEpFE4Av8ElS38t3Tjp+/jrcX51np//vrfkk7B2rDN6AigcTFoUvmBS/7r8IAF8ubE5moC6Cphl3KqxmAJ8tj9aQ7jnAAAA//+3As24AAAABklEQVQDAF9UmVSCPFZIAAAAAElFTkSuQmCC"
 		}
@@ -2131,7 +2137,7 @@
 			"override": false,
 			"length": 0.6,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,

@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"format": "animated-java:format/blueprint",
-		"format_version": "1.11.0",
+		"format_version": "1.12.0",
 		"uuid": "71d5209a-7dc7-28f9-2734-7d2ade1cf108",
-		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\ingredient\\egg.ajblueprint",
+		"save_location": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/blueprints/ingredient/egg.ajblueprint",
 		"last_used_blueprint_id": "pspp:ingredient/egg"
 	},
 	"resolution": {
@@ -12,11 +12,11 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/egg",
+		"collection": "./ingredients.bpcollection",
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
 		"data_pack": "../../datapacks/animated_java",
-		"on_summon_function": "function gameplay:ingredient/summon/egg.as_root",
-		"collection": "./ingredients.bpcollection"
+		"on_summon_function": "function gameplay:ingredient/summon/egg.as_root"
 	},
 	"elements": [
 		{
@@ -1684,7 +1684,12 @@
 				"variants": {}
 			},
 			"itemModelProperties": {
-				"tints": []
+				"tints": [
+					{
+						"type": "minecraft:constant",
+						"value": 12632260
+					}
+				]
 			},
 			"children": [],
 			"reset": false,
@@ -1692,7 +1697,7 @@
 			"mirror_uv": false,
 			"autouv": 0,
 			"isOpen": false,
-			"primary_selected": false
+			"primary_selected": true
 		}
 	],
 	"outliner": [
@@ -1748,7 +1753,7 @@
 		{
 			"name": "egg.png",
 			"path": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/egg.png",
-			"relative_path": "../../../../../../../../var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/egg.png",
+			"relative_path": "../../resources/assets/temp/textures/item/egg.png",
 			"folder": "item",
 			"namespace": "temp",
 			"id": "0",
@@ -1774,11 +1779,12 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
+			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,
 			"internal": true,
-			"saved": false,
+			"saved": true,
 			"uuid": "43933598-6eb9-9853-ca5e-babeb2d1e9d8",
 			"source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAFK0lEQVR4AexXvY4cRRCuHSHONhy2jIQc8AwkiFcgRYQ8AwEJmSMCUiIeAJEgIqcESAQgAhASsmRLlv/kv5N19p19vvPd7cm+9X6j+Vq1NdUz3bsz6xt7LX2u7uqq6uqvqnv2CnnL/yURcPjf9xOia74YF7Lr2CnxWgmwidl5yiYxGxvLzmN+XeobCYglFNPnJBaLEdPnxM6xjRLARI6f7YvG6NRpAcZXfpjkbKRt4YsYgNZzzL05z5Hw9RCLESUg5vBycyu29Nr1OHgsidiaS4A2Lj44I4AOTBJQSa1PGVsfdAFgfXUOds2bp9h7Ni4B3gZWRxKsfmjzGgFkKdz7R0/keArvYCDBVtSzo27/j4vRdwNdANAWkrlg3BdqBORuBBJyfU6S/QwBqBArX0tyPBbRUAbwU1N3SBsQpmGNuT8l/axdV/MZAroKOqQ47QSsrYkA1amOdw6kxOZTOZ6iUktTpZrWJocHosF4ufLUpxdHbT6eTSCgKcm2wH2vp+bmHZC5xdYCATSMybLq0+pzvTh7WgDOmyR+RxDWjned0q7nznFQD7E4yQTEAmi990lcxqdM59A2tuslAfu/fTsJL7y1qF5+VFujfBfU22DdOMe3XSPWCbQPeVT7cl7mGIy6G5QEdBUOn7euYi0rTjoBqLZGJEN9DfTjxZc+uJkKs9JhfY7BL19+NmmCFzKdAM/b0b2uLsDBnXRmVJ5NSQBfeMhQCVaIIeyc+hYJQgD8PQG8uLEhAPZKQUv4ctk7WLng/Gdti71fv47+geL4J6nQ+kCScYaR9xDaA6WE0z5FeNk/OifFFOF15323EatOwK9AD7aDgs30NwQqbsPZecgn4XeGPoiN0zanb3kF2oxP4joPsEhuiNFOQKQTWCmbAKqsYddP2rydgJOWccf5FOHOM3B1x2t3ubrDuroY0y1XsoOsrMVhB1LWDBZTrDog8FdVHlXVOLq/I8CL3SMBgn3mAF8YjdB5rGxMZu6Ta77qgKObm1LCVBrVBsjoO+vvCsC5lU8f7ooG13nH7ZsS5jS0supI2vH3hDVbdD7YDvjq0r+jlMM32SBGMgHoBg+s+vb2rmjcurohAN4PwCbCd6bsPnahllVH0s76Y44DQM4D+iYTMM8my/DhQXL20j7F3vOxALH7jTXg7r3H4oEbnz+/LgR1kPRBFwDb1zYFYOfARgN5aHAtZo91fSDMm2BtB98BPKw9GPVaejbFx9/8XD4mYBiVtmAAVpeSet57ziFpoyXjYh04d2FdAF1tjLGmgbwA6Jgrxh5wwCZ4Pm9MB3iHS9GVBIDZq9c3xINXYQRmdTEGaAeJeAD0xPvvrYkGvyhctxJfEIA52XjWft55ScC8zm+CXyDg8x9/H3kHeri1KwAqC1gb2wmffHcpxEHVWMF//r8tGvw6MB6qDfz95zUBsCeA9VhuWFsUgYBFAw3Vf4aAJqZRDYAVtRJruvokxMa88OG6AFxH1QH4A9RTWn/qu5IzBHQVdEhxagSAcVQIyDkI/GL2TWv0wX4WKX70n1fWCJg30FD9XAJwl69cvi9bD3ZqONg7FEAfOKVStME9B27feSQa2E8DOeg9+hq7BPS12TLi5u4RJQC/qXWwM2fXBKAOXQCwstQ3SdjCB6Dd/s5YAM4h7d7Q9YWir8BDidtIACpBfPHTXyMPuQe1MRhfy9yYi9g3ErBI4KH4rggYSqX6ynPVAX0xO5S4qw4YSqX6ynPVAX0xO5S4qw4YSqX6ynPVAX0xu6y4i+7zCgAA///SskfsAAAABklEQVQDAMRgQr1wBTupAAAAAElFTkSuQmCC"
 		}
@@ -2032,7 +2038,7 @@
 			"override": false,
 			"length": 0.6,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,

@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"format": "animated-java:format/blueprint",
-		"format_version": "1.11.0",
+		"format_version": "1.12.0",
 		"uuid": "b3355755-b2b4-6b7d-e246-1f6a2970f601",
-		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\ingredient\\butter.ajblueprint",
+		"save_location": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/blueprints/ingredient/butter.ajblueprint",
 		"last_used_blueprint_id": "pspp:ingredient/butter"
 	},
 	"resolution": {
@@ -12,13 +12,13 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/butter",
+		"collection": "./ingredients.bpcollection",
 		"render_box": [48, 48],
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
 		"preview_resource_packs": [],
 		"data_pack": "../../datapacks/animated_java",
-		"on_summon_function": "function gameplay:ingredient/summon/butter.as_root",
-		"collection": "./ingredients.bpcollection"
+		"on_summon_function": "function gameplay:ingredient/summon/butter.as_root"
 	},
 	"elements": [
 		{
@@ -597,7 +597,12 @@
 				"variants": {}
 			},
 			"itemModelProperties": {
-				"tints": []
+				"tints": [
+					{
+						"type": "minecraft:constant",
+						"value": 12632260
+					}
+				]
 			},
 			"children": [],
 			"reset": false,
@@ -605,7 +610,7 @@
 			"mirror_uv": false,
 			"autouv": 0,
 			"isOpen": false,
-			"primary_selected": false
+			"primary_selected": true
 		}
 	],
 	"outliner": [
@@ -638,7 +643,7 @@
 		{
 			"name": "butter.png",
 			"path": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/butter.png",
-			"relative_path": "../../../../../../../../var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/butter.png",
+			"relative_path": "../../resources/assets/temp/textures/item/butter.png",
 			"folder": "item",
 			"namespace": "temp",
 			"id": "0",
@@ -664,11 +669,12 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
+			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,
 			"internal": true,
-			"saved": false,
+			"saved": true,
 			"uuid": "fc04422c-f062-8f80-5507-28a2038d265c",
 			"source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADVUlEQVR4AexavW4TQRAen3MEQoGQQkmJxCPQU/AMSLwDr0NDTY9oKHgOCiQKUoAICgnEduyz4+Q75TuNJrvZu8S7ie420qfZn9n5Zmdm986xC7n4m35/u06JC9pGrP58WWssfr5bbxLaNtokrgMAIg6kkppTO5SKn5wFsr6cfZVqsqgx/X0sMUEecIKbjqyqbwLM/30UAPMu+AJ0uvglGnYtbGrADrjrCkBnqCiYEUoGYjmv5DqYHU1Fw9qYHUwEIB+yDjBj5C/Gj8UFnWW0ue509Vc0aMcnwQnkCvBFaGu7FBeoX51U4gLnKaljbXHeJ3U2Xe1qui/Aar6ULrB8uQJ4Fi+dVXOWea6ZURvJWH3XPYCxcueJaIy3twQI+YG1APVyBTASVpb3S9Gw87avdV1tVphdx749x8gSwPlNSzxBgFwBN40ssx2yw6dASA/nGODNH9LnPKoFYN9K2ATseK6A8uE9AXi7+6SNHPs+fWackvr2LuCbHLIDUI+SlRCS1NdPBt1GdQDWzuAqgIGibD4LcMBKnnGfpL6dZ6atpD7fP9i30j4VQn28FbYB7ZAvVwDf8BgRSmaU/ZD03QW+cfL6/vcQ4us6Pz86EQ3y5gp4+urDCNGc7P8XjcO9A9HgbW7lg0c74oK25WqDE9y7L96PWA1aHv44598gtG22wV1XAByBQymhOXU7lQ/krAMA0udvPo2uAqLVBVfZwhw4NeBQSpC7CQAHhiZzAIaWcbvfXAE2IkPr5woYWsbtfnMF2Ij0rR/aT1MB+KZUA19fbxLaNtrWsb3Pr9cpQf46AC6HqBBLak5sPBaPzy45C+2IVh6Xz0RDz7Vp67Vou9aAm4645mOPgbuugNhEd9l+EwB8Vw74nEUWu8BnBxyAbz71eBOA1MR3ha9ANoDUDoETSM1r+XIF2IgMrZ8rgBnnDc9+LJmKp63/uQLaRqqverkC+prZtvvqXQW03Tj1cgAYiaHKXAFDzTz3nSuAkRiqbCoAn82B2IEABxCbp639JgBtF/RNLwegbxntup/itj6f3xavDVA+AoxIKCO4ubuAdq0M8Vj92P1cAePdl/UvRW2kbbbtfKjfZj248dvAkK1Y8+CuKwCOxCLx2dWccMSnFxq/7jw5zwAAAP//pqr8CgAAAAZJREFUAwDwhKIETWTU5wAAAABJRU5ErkJggg=="
 		}
@@ -922,7 +928,7 @@
 			"override": false,
 			"length": 0.6,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,

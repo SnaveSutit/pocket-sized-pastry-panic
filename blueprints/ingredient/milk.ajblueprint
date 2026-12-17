@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"format": "animated-java:format/blueprint",
-		"format_version": "1.11.0",
+		"format_version": "1.12.0",
 		"uuid": "8477d14f-c18f-6d47-1918-3fecd60e0bcc",
-		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\ingredient\\milk.ajblueprint",
+		"save_location": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/blueprints/ingredient/milk.ajblueprint",
 		"last_used_blueprint_id": "pspp:ingredient/milk"
 	},
 	"resolution": {
@@ -12,11 +12,11 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/milk",
+		"collection": "./ingredients.bpcollection",
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
 		"data_pack": "../../datapacks/animated_java",
-		"on_summon_function": "function gameplay:ingredient/summon/milk.as_root",
-		"collection": "./ingredients.bpcollection"
+		"on_summon_function": "function gameplay:ingredient/summon/milk.as_root"
 	},
 	"elements": [
 		{
@@ -405,7 +405,12 @@
 				"variants": {}
 			},
 			"itemModelProperties": {
-				"tints": []
+				"tints": [
+					{
+						"type": "minecraft:constant",
+						"value": 12632260
+					}
+				]
 			},
 			"children": [],
 			"reset": false,
@@ -413,7 +418,7 @@
 			"mirror_uv": false,
 			"autouv": 0,
 			"isOpen": false,
-			"primary_selected": false
+			"primary_selected": true
 		}
 	],
 	"outliner": [
@@ -442,7 +447,7 @@
 		{
 			"name": "milk.png",
 			"path": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/milk.png",
-			"relative_path": "../../../../../../../../var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/milk.png",
+			"relative_path": "../../resources/assets/temp/textures/item/milk.png",
 			"folder": "item",
 			"namespace": "temp",
 			"id": "0",
@@ -468,11 +473,12 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
+			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,
 			"internal": true,
-			"saved": false,
+			"saved": true,
 			"uuid": "ad7f5c74-e6d2-e201-2658-c64ea68ee85d",
 			"source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAFB0lEQVR4Aeybz28bRRTHn7e0VEnapmpK0x/CSKX8OISAKoGAAxwBIfEfwAHElWMlJBvhG5wRByQOiBMnpAoB4YToAXGoROkFCJVaVKoWijChCahBMf5s9rsZxl57d71u7XijfPRmZt98d/a9F3t2Vwks+rn46fsNaP34SWMQ0IBI1mKt1reNVkirbXsR+UXrkA6aLrFu5LepHc3lPBqPrDuXtnTDALgDOjCoLVKzSC1dlzQDNXRg6ePTBmeWvjKX81+ftW64PrSlg0UbrZC337WlNmfeOWW9wCckWgcaaH1//hsD2nDpp2v2Pz47a5dcouNa88pvlw2YK9AOK0ADk2iD6rMnDYguDBoENCBJZ22tab3w51XvPWSgcbRB/bwWTSgrwI/gkfmjBncfv99c9h48Zt2Qj7IqPaoK1H/m1Hv1LGhekr3nuZfraXjopTfqkKRTVoAfGWXZH+/Xn5qaNejnl/b4/JHjBnbimIWknZjWL9ItK8BssR2zxTB7RWQQDWiLjsVvWQFFpUnfBlt6m5X1wMJjBlvjt7fFbhC0irICFImi7OzeaYOi9Gz5soUUJhgJRboTVwHR5cemIwD8fUDskbGRdx/hn2b2wJyBP150vyMARZ9g1PXiAGgvf+XqLwbcccHPF34woCog7wVx792Lz996tQHfffBmA/zz8E3ikqTF3G74enqWEAfAd5iUfuoANFdWDagGl+RAnWsfOmd3Xvmy5rK+/EUNNEYbFg/8XQPu3EB3espUW2wov6kDMJSzj4BoOwCbmdJaeBbgwnd6LzQvyf7RvGGwfPGawfr6TYMbqzcNNA8fUF+WSlAby1OcrkRPthZefMFCHj9pCw76dpJFC+12AGiONiy06BVKsyMAG8Fuy0Lz9+sGSQu83lw1mJudNqANVIELY5CkU33y0RrYoWqtKys7agZre2oGRx+smUP1qadrLq3VCy3oCEDSArbreKBn6bfqAqkC0PnIOqg/sP13zawX3gnKCvACkrvLLtFFlbVnarfBzp27DPbPzhjQhsMH9xvgA7kXkHaiqiPyLytAXwfaZwcb/1geooCa/z07f9c+Ax2XnZneZWDRDz4QdQc3d0yZ9SI6Q4BVEGgXxTA086yt35wwAK6TMujuosK2dliyzi6L45rnarltsg3s/kDHGAP1B7bKekqhMADcWqb0T+02DM3UJ8/gGGih3PuD5uouLLbuu3faKd+/k20Xsg06j6x81M9s+2Ven/6eDSsg88m20YRAd1a6JqoA1M9rpUu2QTp+ptXHB+TXYZXhJNsxId1AWQHp4pTf6+qvfxqQXRdfER/wxwvrJ1ROWQHhu3felXuh5nOgG+5+n7Y3bauLZptHXj9dgcOvfFjpxonXPqoAPrAl4LW8T+/4js9zy9otKyBrxHhn4JJ1fuH+SZWRNO4toKwALyADd/lcgIGFMgpsrP9lvYjlvMooKyB898678jhEBTXQhILkJJOUZR1Psv48+W27CtCFpbUTGwBVxMQGQBUSB0DPBPtZ970hbQn5Vs8R/PG8/cq+hQrsmHuiUiRxAPIubNznBUVnatwCUlaA//haT3I6bM7376NeEWEF+EEoYtHD0CxiXb5GoP+/U8Z9h7jPrq5NpfJwPeS+5+sVBy7YJZ434o2wAkZ8jUNdXqD/q0trh7qa2yBeVkBS0IOZGetGkv+4jpcV0C3LjI1rRrOue+wrIOsF+/7/AQAA//+nkC12AAAABklEQVQDAOCvg32MI/YCAAAAAElFTkSuQmCC"
 		}
@@ -726,7 +732,7 @@
 			"override": false,
 			"length": 0.6,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,

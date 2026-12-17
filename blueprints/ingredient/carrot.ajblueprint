@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"format": "animated-java:format/blueprint",
-		"format_version": "1.11.0",
+		"format_version": "1.12.0",
 		"uuid": "7d6dbd8e-0c1a-9a07-436d-446cf68dad33",
-		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\ingredient\\carrot.ajblueprint",
+		"save_location": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/blueprints/ingredient/carrot.ajblueprint",
 		"last_used_blueprint_id": "pspp:ingredient/carrot"
 	},
 	"resolution": {
@@ -593,7 +593,12 @@
 				"variants": {}
 			},
 			"itemModelProperties": {
-				"tints": []
+				"tints": [
+					{
+						"type": "minecraft:constant",
+						"value": 12632260
+					}
+				]
 			},
 			"children": [],
 			"reset": false,
@@ -601,7 +606,7 @@
 			"mirror_uv": false,
 			"autouv": 0,
 			"isOpen": false,
-			"primary_selected": false
+			"primary_selected": true
 		}
 	],
 	"outliner": [
@@ -634,7 +639,6 @@
 		{
 			"name": "carrot.png",
 			"path": "C:\\Users\\User\\Downloads\\carrot.png",
-			"relative_path": "../../../../../../Downloads/carrot.png",
 			"folder": "item",
 			"namespace": "temp",
 			"id": "0",
@@ -660,6 +664,7 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
+			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,
