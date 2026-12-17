@@ -17,7 +17,8 @@
 		"resource_pack": "../../resources",
 		"preview_resource_packs": [],
 		"data_pack": "../../datapacks/animated_java",
-		"on_summon_function": "tag @s add pspp.new"
+		"on_summon_function": "tag @s add pspp.new",
+		"use_entity_stacking": false
 	},
 	"elements": [
 		{
@@ -4272,7 +4273,7 @@
 				"response": true,
 				"on_interact_function": "function gameplay:mouselift/on_interact",
 				"on_attack_function": "function gameplay:mouselift/on_attack",
-				"on_summon_function": "",
+				"on_summon_function": "data remove entity @s CustomName",
 				"on_remove_function": "",
 				"on_tick_function": ""
 			},
@@ -4297,6 +4298,25 @@
 				"on_tick_function": ""
 			},
 			"uuid": "1ef17763-d4d7-1d98-bb6c-bc2b4a3c6cec",
+			"type": "locator"
+		},
+		{
+			"name": "fork_mount",
+			"position": [0, 51, -64],
+			"rotation": [0, 0, 0],
+			"ignore_inherited_scale": false,
+			"visibility": true,
+			"locked": false,
+			"scope": 0,
+			"config": {
+				"use_entity": true,
+				"entity_type": "minecraft:item_display",
+				"sync_passenger_rotation": true,
+				"on_summon_function": "",
+				"on_remove_function": "",
+				"on_tick_function": ""
+			},
+			"uuid": "6d14e48d-5d59-64c4-1045-f53780839da1",
 			"type": "locator"
 		}
 	],
@@ -4334,7 +4354,7 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": true,
+			"isOpen": false,
 			"primary_selected": false
 		},
 		{
@@ -4473,7 +4493,7 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": true,
+			"isOpen": false,
 			"primary_selected": false
 		},
 		{
@@ -4576,7 +4596,7 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": true,
+			"isOpen": false,
 			"primary_selected": false
 		},
 		{
@@ -4679,7 +4699,7 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": true,
+			"isOpen": false,
 			"primary_selected": false
 		},
 		{
@@ -4782,7 +4802,7 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": true,
+			"isOpen": false,
 			"primary_selected": false
 		},
 		{
@@ -4921,7 +4941,7 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": true,
+			"isOpen": false,
 			"primary_selected": false
 		},
 		{
@@ -5044,7 +5064,7 @@
 					"children": [
 						{
 							"uuid": "0fedca3f-0867-f5a6-dc2b-072995da2f88",
-							"isOpen": true,
+							"isOpen": false,
 							"children": [
 								"ad87c08c-7247-30cb-2d85-b7a2de888171",
 								"fabe4167-4368-2b1f-5055-56427c2c317c",
@@ -5077,7 +5097,7 @@
 						},
 						{
 							"uuid": "3253b387-3b28-07df-995c-aff1d53e85bc",
-							"isOpen": true,
+							"isOpen": false,
 							"children": [
 								{
 									"uuid": "2319eb44-f911-dd94-5dfa-efcd1421329d",
@@ -5095,7 +5115,7 @@
 						},
 						{
 							"uuid": "dd8763d4-2c98-458e-39ae-1b0e65d0b106",
-							"isOpen": true,
+							"isOpen": false,
 							"children": [
 								{
 									"uuid": "9a6fe67b-fd5d-9ad3-0fc0-4d120a909715",
@@ -5113,7 +5133,7 @@
 						},
 						{
 							"uuid": "0fe26b1f-56a4-bd05-e385-f989fe974237",
-							"isOpen": true,
+							"isOpen": false,
 							"children": [
 								{
 									"uuid": "58e940f7-90da-d55c-bfef-7f26063a1c0d",
@@ -5138,7 +5158,7 @@
 						},
 						{
 							"uuid": "f9a89e2d-dab9-876f-2d3d-bf573266fe33",
-							"isOpen": true,
+							"isOpen": false,
 							"children": [
 								{
 									"uuid": "b8fc573f-c8b2-4947-b177-7c75e7eb6efb",
@@ -5163,7 +5183,7 @@
 						},
 						{
 							"uuid": "378d4bdc-8450-e320-5a21-b75ba94b0e57",
-							"isOpen": true,
+							"isOpen": false,
 							"children": [
 								{
 									"uuid": "146a87a5-4df9-0d8a-e9d2-fa1fde63dd52",
@@ -5189,7 +5209,8 @@
 								"7d7112b1-b997-5671-0106-b1b59f2c2379",
 								"a2d594ea-2736-a6f2-3463-3f3351687f51",
 								"b86cae33-1dff-6e44-f47d-3711c4812f47",
-								"0f80fdeb-8b1b-8899-2866-84681e7c9b1a"
+								"0f80fdeb-8b1b-8899-2866-84681e7c9b1a",
+								"6d14e48d-5d59-64c4-1045-f53780839da1"
 							]
 						},
 						"0fb99cd1-cd11-a02a-5fba-7ccb5db124c2",
@@ -5436,5 +5457,1418 @@
 			"is_default": true
 		},
 		"list": []
-	}
+	},
+	"animations": [
+		{
+			"uuid": "3d0671c4-dfc9-4934-14d4-d427fb539c0b",
+			"name": "fork_level_0",
+			"loop": "hold",
+			"override": false,
+			"length": 0.1,
+			"snapping": 20,
+			"selected": false,
+			"saved": true,
+			"path": "",
+			"scope": 0,
+			"anim_time_update": "",
+			"blend_weight": "",
+			"start_delay": "",
+			"loop_delay": "0",
+			"excluded_nodes": [],
+			"preview_variants": [],
+			"preview_texture_slots": {},
+			"animators": {
+				"0fedca3f-0867-f5a6-dc2b-072995da2f88": {
+					"name": "head",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"76c7049e-9cfa-b3a2-3750-6fac8267cd8b": {
+					"name": "root",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false,
+					"keyframes": [
+						{
+							"channel": "position",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "-6",
+									"z": "0"
+								}
+							],
+							"uuid": "464dfa1e-35bf-6512-2115-94fba7eb5a7c",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"ae7f199c-d5a4-2441-d6e3-5556a21b8c2d": {
+					"name": "fork",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false,
+					"keyframes": [
+						{
+							"channel": "position",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "-20",
+									"z": "0"
+								}
+							],
+							"uuid": "c7835c75-6f3f-96b9-a8f0-2c7524871276",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"0d4fc549-734f-b38c-d311-d028d030ccb3": {
+					"name": "body",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"378d4bdc-8450-e320-5a21-b75ba94b0e57": {
+					"name": "tail_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"146a87a5-4df9-0d8a-e9d2-fa1fde63dd52": {
+					"name": "tail_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"ffa4fe1b-cb09-b328-c1b6-5c6935af17b4": {
+					"name": "tail_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"3253b387-3b28-07df-995c-aff1d53e85bc": {
+					"name": "arm_right_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2319eb44-f911-dd94-5dfa-efcd1421329d": {
+					"name": "arm_right_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"f82c2915-a951-8a7d-3ab8-9d84b19adeb0": {
+					"name": "arm_right_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"dd8763d4-2c98-458e-39ae-1b0e65d0b106": {
+					"name": "arm_left_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"9a6fe67b-fd5d-9ad3-0fc0-4d120a909715": {
+					"name": "arm_left_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2be2fb44-d4ed-1c14-cc34-fbe2915e6456": {
+					"name": "arm_left_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"f9a89e2d-dab9-876f-2d3d-bf573266fe33": {
+					"name": "leg_left_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"b8fc573f-c8b2-4947-b177-7c75e7eb6efb": {
+					"name": "leg_left_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"8a7bd2ee-9a68-a550-09ac-215a9fee422b": {
+					"name": "leg_left_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"77959534-1336-e8a7-6fee-1e274aabea24": {
+					"name": "leg_left_4",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"0fe26b1f-56a4-bd05-e385-f989fe974237": {
+					"name": "leg_right_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"58e940f7-90da-d55c-bfef-7f26063a1c0d": {
+					"name": "leg_right_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"c403a032-b7f1-f5d2-c7a1-f2b0509d8c16": {
+					"name": "leg_right_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"b39a9caa-f2dc-2ede-eb9e-aff8a138bff4": {
+					"name": "leg_right_4",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"338e989b-16d8-8a4e-d5d4-931ae7b189c0": {
+					"name": "hitbox",
+					"type": "animated_java:interaction",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"1ef17763-d4d7-1d98-bb6c-bc2b4a3c6cec": {
+					"name": "seat",
+					"type": "locator",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"6d14e48d-5d59-64c4-1045-f53780839da1": {
+					"name": "fork_mount",
+					"type": "locator",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				}
+			}
+		},
+		{
+			"uuid": "248217bf-44aa-f328-3095-385b53a273f2",
+			"name": "fork_level_1",
+			"loop": "hold",
+			"override": false,
+			"length": 0.1,
+			"snapping": 20,
+			"selected": false,
+			"saved": true,
+			"path": "",
+			"scope": 0,
+			"anim_time_update": "",
+			"blend_weight": "",
+			"start_delay": "",
+			"loop_delay": "0",
+			"excluded_nodes": [
+				{
+					"icon": "account_tree",
+					"name": "arm_left_1",
+					"value": "dd8763d4-2c98-458e-39ae-1b0e65d0b106"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_left_2",
+					"value": "9a6fe67b-fd5d-9ad3-0fc0-4d120a909715"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_left_3",
+					"value": "2be2fb44-d4ed-1c14-cc34-fbe2915e6456"
+				},
+				{
+					"icon": "account_tree",
+					"name": "arm_right_1",
+					"value": "3253b387-3b28-07df-995c-aff1d53e85bc"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_right_2",
+					"value": "2319eb44-f911-dd94-5dfa-efcd1421329d"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_right_3",
+					"value": "f82c2915-a951-8a7d-3ab8-9d84b19adeb0"
+				},
+				{
+					"icon": "folder",
+					"name": "body",
+					"value": "0d4fc549-734f-b38c-d311-d028d030ccb3"
+				},
+				{
+					"icon": "fa-computer-mouse",
+					"name": "hitbox",
+					"value": "338e989b-16d8-8a4e-d5d4-931ae7b189c0"
+				},
+				{
+					"icon": "account_tree",
+					"name": "leg_left_1",
+					"value": "f9a89e2d-dab9-876f-2d3d-bf573266fe33"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_2",
+					"value": "b8fc573f-c8b2-4947-b177-7c75e7eb6efb"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_3",
+					"value": "8a7bd2ee-9a68-a550-09ac-215a9fee422b"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_4",
+					"value": "77959534-1336-e8a7-6fee-1e274aabea24"
+				},
+				{
+					"icon": "account_tree",
+					"name": "leg_right_1",
+					"value": "0fe26b1f-56a4-bd05-e385-f989fe974237"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_2",
+					"value": "58e940f7-90da-d55c-bfef-7f26063a1c0d"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_3",
+					"value": "c403a032-b7f1-f5d2-c7a1-f2b0509d8c16"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_4",
+					"value": "b39a9caa-f2dc-2ede-eb9e-aff8a138bff4"
+				},
+				{
+					"icon": "account_tree",
+					"name": "root",
+					"value": "76c7049e-9cfa-b3a2-3750-6fac8267cd8b"
+				},
+				{
+					"icon": "fa-anchor",
+					"name": "seat",
+					"value": "1ef17763-d4d7-1d98-bb6c-bc2b4a3c6cec"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_1",
+					"value": "378d4bdc-8450-e320-5a21-b75ba94b0e57"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_2",
+					"value": "146a87a5-4df9-0d8a-e9d2-fa1fde63dd52"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_3",
+					"value": "ffa4fe1b-cb09-b328-c1b6-5c6935af17b4"
+				}
+			],
+			"preview_variants": [],
+			"preview_texture_slots": {},
+			"animators": {
+				"0fedca3f-0867-f5a6-dc2b-072995da2f88": {
+					"name": "head",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"76c7049e-9cfa-b3a2-3750-6fac8267cd8b": {
+					"name": "root",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"ae7f199c-d5a4-2441-d6e3-5556a21b8c2d": {
+					"name": "fork",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false,
+					"keyframes": [
+						{
+							"channel": "position",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "-16",
+									"z": "0"
+								}
+							],
+							"uuid": "c7835c75-6f3f-96b9-a8f0-2c7524871276",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"0d4fc549-734f-b38c-d311-d028d030ccb3": {
+					"name": "body",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"378d4bdc-8450-e320-5a21-b75ba94b0e57": {
+					"name": "tail_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"146a87a5-4df9-0d8a-e9d2-fa1fde63dd52": {
+					"name": "tail_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"ffa4fe1b-cb09-b328-c1b6-5c6935af17b4": {
+					"name": "tail_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"3253b387-3b28-07df-995c-aff1d53e85bc": {
+					"name": "arm_right_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2319eb44-f911-dd94-5dfa-efcd1421329d": {
+					"name": "arm_right_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"f82c2915-a951-8a7d-3ab8-9d84b19adeb0": {
+					"name": "arm_right_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"dd8763d4-2c98-458e-39ae-1b0e65d0b106": {
+					"name": "arm_left_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"9a6fe67b-fd5d-9ad3-0fc0-4d120a909715": {
+					"name": "arm_left_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2be2fb44-d4ed-1c14-cc34-fbe2915e6456": {
+					"name": "arm_left_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"f9a89e2d-dab9-876f-2d3d-bf573266fe33": {
+					"name": "leg_left_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"b8fc573f-c8b2-4947-b177-7c75e7eb6efb": {
+					"name": "leg_left_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"8a7bd2ee-9a68-a550-09ac-215a9fee422b": {
+					"name": "leg_left_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"77959534-1336-e8a7-6fee-1e274aabea24": {
+					"name": "leg_left_4",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"0fe26b1f-56a4-bd05-e385-f989fe974237": {
+					"name": "leg_right_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"58e940f7-90da-d55c-bfef-7f26063a1c0d": {
+					"name": "leg_right_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"c403a032-b7f1-f5d2-c7a1-f2b0509d8c16": {
+					"name": "leg_right_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"b39a9caa-f2dc-2ede-eb9e-aff8a138bff4": {
+					"name": "leg_right_4",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"338e989b-16d8-8a4e-d5d4-931ae7b189c0": {
+					"name": "hitbox",
+					"type": "animated_java:interaction",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"1ef17763-d4d7-1d98-bb6c-bc2b4a3c6cec": {
+					"name": "seat",
+					"type": "locator",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"6d14e48d-5d59-64c4-1045-f53780839da1": {
+					"name": "fork_mount",
+					"type": "locator",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				}
+			}
+		},
+		{
+			"uuid": "244dfa2e-42cb-5c07-dd7c-c3ff858e0b66",
+			"name": "fork_level_2",
+			"loop": "hold",
+			"override": false,
+			"length": 0.1,
+			"snapping": 20,
+			"selected": false,
+			"saved": true,
+			"path": "",
+			"scope": 0,
+			"anim_time_update": "",
+			"blend_weight": "",
+			"start_delay": "",
+			"loop_delay": "0",
+			"excluded_nodes": [
+				{
+					"icon": "account_tree",
+					"name": "arm_left_1",
+					"value": "dd8763d4-2c98-458e-39ae-1b0e65d0b106"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_left_2",
+					"value": "9a6fe67b-fd5d-9ad3-0fc0-4d120a909715"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_left_3",
+					"value": "2be2fb44-d4ed-1c14-cc34-fbe2915e6456"
+				},
+				{
+					"icon": "account_tree",
+					"name": "arm_right_1",
+					"value": "3253b387-3b28-07df-995c-aff1d53e85bc"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_right_2",
+					"value": "2319eb44-f911-dd94-5dfa-efcd1421329d"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_right_3",
+					"value": "f82c2915-a951-8a7d-3ab8-9d84b19adeb0"
+				},
+				{
+					"icon": "folder",
+					"name": "body",
+					"value": "0d4fc549-734f-b38c-d311-d028d030ccb3"
+				},
+				{
+					"icon": "fa-computer-mouse",
+					"name": "hitbox",
+					"value": "338e989b-16d8-8a4e-d5d4-931ae7b189c0"
+				},
+				{
+					"icon": "account_tree",
+					"name": "leg_left_1",
+					"value": "f9a89e2d-dab9-876f-2d3d-bf573266fe33"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_2",
+					"value": "b8fc573f-c8b2-4947-b177-7c75e7eb6efb"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_3",
+					"value": "8a7bd2ee-9a68-a550-09ac-215a9fee422b"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_4",
+					"value": "77959534-1336-e8a7-6fee-1e274aabea24"
+				},
+				{
+					"icon": "account_tree",
+					"name": "leg_right_1",
+					"value": "0fe26b1f-56a4-bd05-e385-f989fe974237"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_2",
+					"value": "58e940f7-90da-d55c-bfef-7f26063a1c0d"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_3",
+					"value": "c403a032-b7f1-f5d2-c7a1-f2b0509d8c16"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_4",
+					"value": "b39a9caa-f2dc-2ede-eb9e-aff8a138bff4"
+				},
+				{
+					"icon": "account_tree",
+					"name": "root",
+					"value": "76c7049e-9cfa-b3a2-3750-6fac8267cd8b"
+				},
+				{
+					"icon": "fa-anchor",
+					"name": "seat",
+					"value": "1ef17763-d4d7-1d98-bb6c-bc2b4a3c6cec"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_1",
+					"value": "378d4bdc-8450-e320-5a21-b75ba94b0e57"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_2",
+					"value": "146a87a5-4df9-0d8a-e9d2-fa1fde63dd52"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_3",
+					"value": "ffa4fe1b-cb09-b328-c1b6-5c6935af17b4"
+				}
+			],
+			"preview_variants": [],
+			"preview_texture_slots": {},
+			"animators": {
+				"0fedca3f-0867-f5a6-dc2b-072995da2f88": {
+					"name": "head",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false,
+					"keyframes": [
+						{
+							"channel": "rotation",
+							"data_points": [
+								{
+									"x": "30",
+									"y": "0",
+									"z": "0"
+								}
+							],
+							"uuid": "af6327a9-6a2b-2f3c-bc1d-8549ba928f66",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"76c7049e-9cfa-b3a2-3750-6fac8267cd8b": {
+					"name": "root",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"ae7f199c-d5a4-2441-d6e3-5556a21b8c2d": {
+					"name": "fork",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false,
+					"keyframes": [
+						{
+							"channel": "position",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "0",
+									"z": "0"
+								}
+							],
+							"uuid": "c7835c75-6f3f-96b9-a8f0-2c7524871276",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"0d4fc549-734f-b38c-d311-d028d030ccb3": {
+					"name": "body",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"378d4bdc-8450-e320-5a21-b75ba94b0e57": {
+					"name": "tail_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"146a87a5-4df9-0d8a-e9d2-fa1fde63dd52": {
+					"name": "tail_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"ffa4fe1b-cb09-b328-c1b6-5c6935af17b4": {
+					"name": "tail_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"3253b387-3b28-07df-995c-aff1d53e85bc": {
+					"name": "arm_right_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2319eb44-f911-dd94-5dfa-efcd1421329d": {
+					"name": "arm_right_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"f82c2915-a951-8a7d-3ab8-9d84b19adeb0": {
+					"name": "arm_right_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"dd8763d4-2c98-458e-39ae-1b0e65d0b106": {
+					"name": "arm_left_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"9a6fe67b-fd5d-9ad3-0fc0-4d120a909715": {
+					"name": "arm_left_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2be2fb44-d4ed-1c14-cc34-fbe2915e6456": {
+					"name": "arm_left_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"f9a89e2d-dab9-876f-2d3d-bf573266fe33": {
+					"name": "leg_left_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"b8fc573f-c8b2-4947-b177-7c75e7eb6efb": {
+					"name": "leg_left_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"8a7bd2ee-9a68-a550-09ac-215a9fee422b": {
+					"name": "leg_left_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"77959534-1336-e8a7-6fee-1e274aabea24": {
+					"name": "leg_left_4",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"0fe26b1f-56a4-bd05-e385-f989fe974237": {
+					"name": "leg_right_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"58e940f7-90da-d55c-bfef-7f26063a1c0d": {
+					"name": "leg_right_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"c403a032-b7f1-f5d2-c7a1-f2b0509d8c16": {
+					"name": "leg_right_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"b39a9caa-f2dc-2ede-eb9e-aff8a138bff4": {
+					"name": "leg_right_4",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"338e989b-16d8-8a4e-d5d4-931ae7b189c0": {
+					"name": "hitbox",
+					"type": "animated_java:interaction",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"1ef17763-d4d7-1d98-bb6c-bc2b4a3c6cec": {
+					"name": "seat",
+					"type": "locator",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"6d14e48d-5d59-64c4-1045-f53780839da1": {
+					"name": "fork_mount",
+					"type": "locator",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				}
+			}
+		},
+		{
+			"uuid": "f0867511-052c-9d76-af6c-e4cdec6fdfa3",
+			"name": "fork_level_3",
+			"loop": "hold",
+			"override": false,
+			"length": 0.1,
+			"snapping": 20,
+			"selected": false,
+			"saved": true,
+			"path": "",
+			"scope": 0,
+			"anim_time_update": "",
+			"blend_weight": "",
+			"start_delay": "",
+			"loop_delay": "0",
+			"excluded_nodes": [
+				{
+					"icon": "account_tree",
+					"name": "arm_left_1",
+					"value": "dd8763d4-2c98-458e-39ae-1b0e65d0b106"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_left_2",
+					"value": "9a6fe67b-fd5d-9ad3-0fc0-4d120a909715"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_left_3",
+					"value": "2be2fb44-d4ed-1c14-cc34-fbe2915e6456"
+				},
+				{
+					"icon": "account_tree",
+					"name": "arm_right_1",
+					"value": "3253b387-3b28-07df-995c-aff1d53e85bc"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_right_2",
+					"value": "2319eb44-f911-dd94-5dfa-efcd1421329d"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_right_3",
+					"value": "f82c2915-a951-8a7d-3ab8-9d84b19adeb0"
+				},
+				{
+					"icon": "folder",
+					"name": "body",
+					"value": "0d4fc549-734f-b38c-d311-d028d030ccb3"
+				},
+				{
+					"icon": "fa-computer-mouse",
+					"name": "hitbox",
+					"value": "338e989b-16d8-8a4e-d5d4-931ae7b189c0"
+				},
+				{
+					"icon": "account_tree",
+					"name": "leg_left_1",
+					"value": "f9a89e2d-dab9-876f-2d3d-bf573266fe33"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_2",
+					"value": "b8fc573f-c8b2-4947-b177-7c75e7eb6efb"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_3",
+					"value": "8a7bd2ee-9a68-a550-09ac-215a9fee422b"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_4",
+					"value": "77959534-1336-e8a7-6fee-1e274aabea24"
+				},
+				{
+					"icon": "account_tree",
+					"name": "leg_right_1",
+					"value": "0fe26b1f-56a4-bd05-e385-f989fe974237"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_2",
+					"value": "58e940f7-90da-d55c-bfef-7f26063a1c0d"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_3",
+					"value": "c403a032-b7f1-f5d2-c7a1-f2b0509d8c16"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_4",
+					"value": "b39a9caa-f2dc-2ede-eb9e-aff8a138bff4"
+				},
+				{
+					"icon": "account_tree",
+					"name": "root",
+					"value": "76c7049e-9cfa-b3a2-3750-6fac8267cd8b"
+				},
+				{
+					"icon": "fa-anchor",
+					"name": "seat",
+					"value": "1ef17763-d4d7-1d98-bb6c-bc2b4a3c6cec"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_1",
+					"value": "378d4bdc-8450-e320-5a21-b75ba94b0e57"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_2",
+					"value": "146a87a5-4df9-0d8a-e9d2-fa1fde63dd52"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_3",
+					"value": "ffa4fe1b-cb09-b328-c1b6-5c6935af17b4"
+				}
+			],
+			"preview_variants": [],
+			"preview_texture_slots": {},
+			"animators": {
+				"0fedca3f-0867-f5a6-dc2b-072995da2f88": {
+					"name": "head",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false,
+					"keyframes": [
+						{
+							"channel": "rotation",
+							"data_points": [
+								{
+									"x": "60",
+									"y": "0",
+									"z": "0"
+								}
+							],
+							"uuid": "af6327a9-6a2b-2f3c-bc1d-8549ba928f66",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"76c7049e-9cfa-b3a2-3750-6fac8267cd8b": {
+					"name": "root",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"ae7f199c-d5a4-2441-d6e3-5556a21b8c2d": {
+					"name": "fork",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false,
+					"keyframes": [
+						{
+							"channel": "position",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "16",
+									"z": "0"
+								}
+							],
+							"uuid": "c7835c75-6f3f-96b9-a8f0-2c7524871276",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"0d4fc549-734f-b38c-d311-d028d030ccb3": {
+					"name": "body",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"378d4bdc-8450-e320-5a21-b75ba94b0e57": {
+					"name": "tail_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"146a87a5-4df9-0d8a-e9d2-fa1fde63dd52": {
+					"name": "tail_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"ffa4fe1b-cb09-b328-c1b6-5c6935af17b4": {
+					"name": "tail_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"3253b387-3b28-07df-995c-aff1d53e85bc": {
+					"name": "arm_right_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2319eb44-f911-dd94-5dfa-efcd1421329d": {
+					"name": "arm_right_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"f82c2915-a951-8a7d-3ab8-9d84b19adeb0": {
+					"name": "arm_right_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"dd8763d4-2c98-458e-39ae-1b0e65d0b106": {
+					"name": "arm_left_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"9a6fe67b-fd5d-9ad3-0fc0-4d120a909715": {
+					"name": "arm_left_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2be2fb44-d4ed-1c14-cc34-fbe2915e6456": {
+					"name": "arm_left_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"f9a89e2d-dab9-876f-2d3d-bf573266fe33": {
+					"name": "leg_left_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"b8fc573f-c8b2-4947-b177-7c75e7eb6efb": {
+					"name": "leg_left_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"8a7bd2ee-9a68-a550-09ac-215a9fee422b": {
+					"name": "leg_left_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"77959534-1336-e8a7-6fee-1e274aabea24": {
+					"name": "leg_left_4",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"0fe26b1f-56a4-bd05-e385-f989fe974237": {
+					"name": "leg_right_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"58e940f7-90da-d55c-bfef-7f26063a1c0d": {
+					"name": "leg_right_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"c403a032-b7f1-f5d2-c7a1-f2b0509d8c16": {
+					"name": "leg_right_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"b39a9caa-f2dc-2ede-eb9e-aff8a138bff4": {
+					"name": "leg_right_4",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"338e989b-16d8-8a4e-d5d4-931ae7b189c0": {
+					"name": "hitbox",
+					"type": "animated_java:interaction",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"1ef17763-d4d7-1d98-bb6c-bc2b4a3c6cec": {
+					"name": "seat",
+					"type": "locator",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"6d14e48d-5d59-64c4-1045-f53780839da1": {
+					"name": "fork_mount",
+					"type": "locator",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				}
+			}
+		},
+		{
+			"uuid": "d0901d0c-3d91-dce0-a7dc-12eee32b3000",
+			"name": "fork_level_4",
+			"loop": "hold",
+			"override": false,
+			"length": 0.1,
+			"snapping": 20,
+			"selected": true,
+			"saved": true,
+			"path": "",
+			"scope": 0,
+			"anim_time_update": "",
+			"blend_weight": "",
+			"start_delay": "",
+			"loop_delay": "0",
+			"excluded_nodes": [
+				{
+					"icon": "account_tree",
+					"name": "arm_left_1",
+					"value": "dd8763d4-2c98-458e-39ae-1b0e65d0b106"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_left_2",
+					"value": "9a6fe67b-fd5d-9ad3-0fc0-4d120a909715"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_left_3",
+					"value": "2be2fb44-d4ed-1c14-cc34-fbe2915e6456"
+				},
+				{
+					"icon": "account_tree",
+					"name": "arm_right_1",
+					"value": "3253b387-3b28-07df-995c-aff1d53e85bc"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_right_2",
+					"value": "2319eb44-f911-dd94-5dfa-efcd1421329d"
+				},
+				{
+					"icon": "folder",
+					"name": "arm_right_3",
+					"value": "f82c2915-a951-8a7d-3ab8-9d84b19adeb0"
+				},
+				{
+					"icon": "folder",
+					"name": "body",
+					"value": "0d4fc549-734f-b38c-d311-d028d030ccb3"
+				},
+				{
+					"icon": "fa-computer-mouse",
+					"name": "hitbox",
+					"value": "338e989b-16d8-8a4e-d5d4-931ae7b189c0"
+				},
+				{
+					"icon": "account_tree",
+					"name": "leg_left_1",
+					"value": "f9a89e2d-dab9-876f-2d3d-bf573266fe33"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_2",
+					"value": "b8fc573f-c8b2-4947-b177-7c75e7eb6efb"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_3",
+					"value": "8a7bd2ee-9a68-a550-09ac-215a9fee422b"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_left_4",
+					"value": "77959534-1336-e8a7-6fee-1e274aabea24"
+				},
+				{
+					"icon": "account_tree",
+					"name": "leg_right_1",
+					"value": "0fe26b1f-56a4-bd05-e385-f989fe974237"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_2",
+					"value": "58e940f7-90da-d55c-bfef-7f26063a1c0d"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_3",
+					"value": "c403a032-b7f1-f5d2-c7a1-f2b0509d8c16"
+				},
+				{
+					"icon": "folder",
+					"name": "leg_right_4",
+					"value": "b39a9caa-f2dc-2ede-eb9e-aff8a138bff4"
+				},
+				{
+					"icon": "account_tree",
+					"name": "root",
+					"value": "76c7049e-9cfa-b3a2-3750-6fac8267cd8b"
+				},
+				{
+					"icon": "fa-anchor",
+					"name": "seat",
+					"value": "1ef17763-d4d7-1d98-bb6c-bc2b4a3c6cec"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_1",
+					"value": "378d4bdc-8450-e320-5a21-b75ba94b0e57"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_2",
+					"value": "146a87a5-4df9-0d8a-e9d2-fa1fde63dd52"
+				},
+				{
+					"icon": "folder",
+					"name": "tail_3",
+					"value": "ffa4fe1b-cb09-b328-c1b6-5c6935af17b4"
+				}
+			],
+			"preview_variants": [],
+			"preview_texture_slots": {},
+			"animators": {
+				"0fedca3f-0867-f5a6-dc2b-072995da2f88": {
+					"name": "head",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false,
+					"keyframes": [
+						{
+							"channel": "rotation",
+							"data_points": [
+								{
+									"x": "82.5",
+									"y": "0",
+									"z": "0"
+								}
+							],
+							"uuid": "af6327a9-6a2b-2f3c-bc1d-8549ba928f66",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"76c7049e-9cfa-b3a2-3750-6fac8267cd8b": {
+					"name": "root",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"ae7f199c-d5a4-2441-d6e3-5556a21b8c2d": {
+					"name": "fork",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false,
+					"keyframes": [
+						{
+							"channel": "position",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "32",
+									"z": "0"
+								}
+							],
+							"uuid": "c7835c75-6f3f-96b9-a8f0-2c7524871276",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"0d4fc549-734f-b38c-d311-d028d030ccb3": {
+					"name": "body",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"378d4bdc-8450-e320-5a21-b75ba94b0e57": {
+					"name": "tail_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"146a87a5-4df9-0d8a-e9d2-fa1fde63dd52": {
+					"name": "tail_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"ffa4fe1b-cb09-b328-c1b6-5c6935af17b4": {
+					"name": "tail_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"3253b387-3b28-07df-995c-aff1d53e85bc": {
+					"name": "arm_right_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2319eb44-f911-dd94-5dfa-efcd1421329d": {
+					"name": "arm_right_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"f82c2915-a951-8a7d-3ab8-9d84b19adeb0": {
+					"name": "arm_right_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"dd8763d4-2c98-458e-39ae-1b0e65d0b106": {
+					"name": "arm_left_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"9a6fe67b-fd5d-9ad3-0fc0-4d120a909715": {
+					"name": "arm_left_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2be2fb44-d4ed-1c14-cc34-fbe2915e6456": {
+					"name": "arm_left_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"f9a89e2d-dab9-876f-2d3d-bf573266fe33": {
+					"name": "leg_left_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"b8fc573f-c8b2-4947-b177-7c75e7eb6efb": {
+					"name": "leg_left_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"8a7bd2ee-9a68-a550-09ac-215a9fee422b": {
+					"name": "leg_left_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"77959534-1336-e8a7-6fee-1e274aabea24": {
+					"name": "leg_left_4",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"0fe26b1f-56a4-bd05-e385-f989fe974237": {
+					"name": "leg_right_1",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"58e940f7-90da-d55c-bfef-7f26063a1c0d": {
+					"name": "leg_right_2",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"c403a032-b7f1-f5d2-c7a1-f2b0509d8c16": {
+					"name": "leg_right_3",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"b39a9caa-f2dc-2ede-eb9e-aff8a138bff4": {
+					"name": "leg_right_4",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"338e989b-16d8-8a4e-d5d4-931ae7b189c0": {
+					"name": "hitbox",
+					"type": "animated_java:interaction",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"1ef17763-d4d7-1d98-bb6c-bc2b4a3c6cec": {
+					"name": "seat",
+					"type": "locator",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"6d14e48d-5d59-64c4-1045-f53780839da1": {
+					"name": "fork_mount",
+					"type": "locator",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				}
+			}
+		}
+	]
 }

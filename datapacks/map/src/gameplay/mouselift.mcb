@@ -2,7 +2,7 @@ import ../score.mcbt
 import ../execute.mcbt
 
 function summon {
-	execute rotated ~90 0 run function pspp:npc/mouselift/summon {args:{}}
+	execute rotated ~90 0 run function pspp:npc/mouselift/summon {args:{animation: fork_level_1}}
 	execute as @e[type=minecraft:item_display,tag=pspp.new,tag=pspp.npc.mouselift.root,limit=1,distance=..1] run {
 		tag @s remove pspp.new
 
@@ -24,6 +24,7 @@ function summon {
 			ride @s mount @e[type=minecraft:nautilus,tag=pspp.new,distance=..1,limit=1]
 			on vehicle {
 				tag @s remove pspp.new
+				set @s pspp.mouselift.fork_level 1
 
 				effect give @s minecraft:invisibility infinite 0 true
 
@@ -40,6 +41,7 @@ function summon {
 }
 
 function setup {
+	create pspp.mouselift.fork_level
 	positioned 21 1 1 rotated 90 0 run function ./summon
 }
 
@@ -56,6 +58,8 @@ function tick minecraft:tick {
 function move {
 	set #pspp.mouselift.move_timer v 0
 
+	as @a[tag=pspp.mouselift.driving,predicate=!gameplay:mouselift/riding_mouselift] run function gameplay:mouselift/dismount
+
 	as @e[type=minecraft:nautilus,tag=pspp.mouselift.main] {
 		set #input.all v 0
 
@@ -71,13 +75,23 @@ function move {
 			store result entity @s[tag=!pspp.mouselift.loaded] Motion[2] double 0.0005 run get #output.vector.z i
 		}
 
+		unless score #look_angle v = @s pspp.mouselift.fork_level run {
+			op @s pspp.mouselift.fork_level = #look_angle v
+			store result storage pspp:mouselift fork_level int 1 run get @s pspp.mouselift.fork_level
+			on passengers on passengers { with storage pspp:mouselift
+				$scoreboard players set @s pspp.npc.mouselift.fork_level_$(fork_level).frame 0
+				$function pspp:npc/mouselift/animations/fork_level_$(fork_level)/resume
+			}
+		}
+
+		tag @s add pspp.mouselift.this
 		execute \
 			at @s \
 			anchored eyes \
-				on passengers \
+				as @p[tag=pspp.mouselift.rider] \
 				rotated as @s \
 				rotated ~ 0 \
-				on vehicle \
+				as @e[type=minecraft:nautilus,tag=pspp.mouselift.this,limit=1,distance=..10] \
 			positioned ^ ^ ^0.7 \
 			rotated as @s \
 			positioned ^ ^ ^1 \
@@ -85,17 +99,30 @@ function move {
 			facing ^ ^ ^-1 \
 			positioned as @s \
 		run rotate @s ~ 0
+		tag @s remove pspp.mouselift.this
+		execute at @s on passengers on passengers run rotate @s ~ 0
+
+		tag @a remove pspp.mouselift.rider
 	}
 }
 
 dir move {
 	function gather_player_input {
+		tag @s add pspp.mouselift.rider
+
 		at @s run function math:get_input_relative_look_vector2d
 
 		op #input.all v = #input.backward v
 		op #input.all v += #input.forward v
 		op #input.all v += #input.left v
 		op #input.all v += #input.right v
+
+		<%%
+			store.fov = 45
+		%%>
+		REPEAT(0,5) as level {
+			if entity @s[x_rotation=<%store.fov - store.fov / 3 * (level + 1)%>..<%store.fov - store.fov / 3 * level%>] run set #look_angle v <%level%>
+		}
 	}
 }
 
@@ -107,7 +134,7 @@ function on_interact {
 	execute on target if predicate gameplay:mouselift/riding_mouselift run set #check v 1
 	if score #check v matches 0 run {
 		function animated_java:global/as_root { \
-			command:'function pspp:npc/mouselift/as_locator {name: seat, command: "ride @p[tag=pspp.mouselift.interacted] mount @s"}'}
+			command:'function pspp:npc/mouselift/as_locator {name: seat, command: "function gameplay:mouselift/mount"}'}
 	}
 	if score #check v matches 1 run {
 		say riding
@@ -117,6 +144,21 @@ function on_interact {
 }
 
 function on_attack {
+}
+
+## Expects to be run as the seat locator
+function mount {
+	ride @p[tag=pspp.mouselift.interacted] mount @s
+	execute as @p[tag=pspp.mouselift.interacted] run {
+		tag @s add pspp.mouselift.driving
+		attribute @s minecraft:camera_distance modifier add pspp:mouselift 1 add_multiplied_total
+	}
+}
+
+## Expects to be run as the player
+function dismount {
+	tag @s remove pspp.mouselift.driving
+	attribute @s minecraft:camera_distance modifier remove pspp:mouselift
 }
 
 predicate riding_mouselift {

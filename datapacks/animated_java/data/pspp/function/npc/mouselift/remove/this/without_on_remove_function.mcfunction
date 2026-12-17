@@ -4,9 +4,10 @@ execute unless entity @s[type=minecraft:item_display,tag=pspp.npc.mouselift.root
 execute store result storage animated_java:temp args.id int 1 run scoreboard players get @s aj.id
 # Data Manager: Read
 function animated_java:global/data_manager/read with storage animated_java:temp args
+function animated_java:global/remove/entity_stack_by_uuid with storage animated_java:temp entry.data.locators.fork_mount
 function animated_java:global/remove/entity_stack_by_uuid with storage animated_java:temp entry.data.locators.seat
 data modify storage animated_java:temp args.uuid set from storage animated_java:temp entry.data.uuids_by_name.hitbox
 function animated_java:global/remove/entity_stack_by_uuid with storage animated_java:temp args
-execute unless data storage animated_java:temp {entry:{data:{rig_hash: '5919e07a5b023c97cac2dd0e42c5fb9164ae24a09d86fb7901ef416ea77554f5'}}} run function animated_java:global/remove/outdated_rig
+execute unless data storage animated_java:temp {entry:{data:{rig_hash: 'dbb4a5934006e20103f6317994104d0a33c1b8b65aa40691d4b5a6543e170627'}}} run function animated_java:global/remove/outdated_rig
 function pspp:npc/mouselift/remove/this/zzz/0 with storage animated_java:temp entry.data.uuids_by_name
 function animated_java:global/remove/entity_stack

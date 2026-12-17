@@ -4,5 +4,13 @@ execute unless score @s aj.is_rig_loaded matches 1 run function animated_java:gl
 execute store result storage animated_java:temp args.id int 1 run scoreboard players get @s aj.id
 # Data Manager: Read
 function animated_java:global/data_manager/read with storage animated_java:temp args
+execute if entity @s[tag=pspp.npc.mouselift.animation.fork_level_0.playing] run function pspp:npc/mouselift/animations/fork_level_0/zzz/on_tick
+execute if entity @s[tag=pspp.npc.mouselift.animation.fork_level_1.playing] run function pspp:npc/mouselift/animations/fork_level_1/zzz/on_tick
+execute if entity @s[tag=pspp.npc.mouselift.animation.fork_level_2.playing] run function pspp:npc/mouselift/animations/fork_level_2/zzz/on_tick
+execute if entity @s[tag=pspp.npc.mouselift.animation.fork_level_3.playing] run function pspp:npc/mouselift/animations/fork_level_3/zzz/on_tick
+execute if entity @s[tag=pspp.npc.mouselift.animation.fork_level_4.playing] run function pspp:npc/mouselift/animations/fork_level_4/zzz/on_tick
 function pspp:npc/mouselift/root/on_tick/transform_floating_entities
-execute on passengers run rotate @s ~ ~
+execute store success score #aj.moved aj.i run data modify storage animated_java:temp entry.data.root_pos set from entity @s Pos
+execute store success score #aj.turned aj.i run data modify storage animated_java:temp entry.data.root_rotation set from entity @s Rotation
+scoreboard players operation #aj.moved aj.i += #aj.turned aj.i
+execute if score #aj.moved aj.i matches 1.. run function pspp:npc/mouselift/root/follow_root

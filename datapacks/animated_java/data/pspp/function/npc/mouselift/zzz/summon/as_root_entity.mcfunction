@@ -13,13 +13,18 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "pspp:npc/mouselift"
-data modify storage animated_java:temp entry.data.rig_hash set value "5919e07a5b023c97cac2dd0e42c5fb9164ae24a09d86fb7901ef416ea77554f5"
+data modify storage animated_java:temp entry.data.rig_hash set value "dbb4a5934006e20103f6317994104d0a33c1b8b65aa40691d4b5a6543e170627"
 tp @s ~ ~ ~ ~ ~
 summon minecraft:interaction ^0 ^0 ^0 { Tags:["aj.global.bone.root.child","aj.global.bone.root.child.interaction","aj.global.bone.root.decendant","aj.global.bone.root.decendant.interaction","aj.global.bone.root.tree","aj.global.entity","aj.global.interaction","aj.global.node","aj.global.node.hitbox","aj.new","pspp.npc.mouselift.bone.root.child","pspp.npc.mouselift.bone.root.child.interaction","pspp.npc.mouselift.bone.root.decendant","pspp.npc.mouselift.bone.root.decendant.interaction","pspp.npc.mouselift.bone.root.tree","pspp.npc.mouselift.entity","pspp.npc.mouselift.interaction","pspp.npc.mouselift.interaction.hitbox","pspp.npc.mouselift.node","pspp.npc.mouselift.node.hitbox"], response: true, width: 4.4375f, height: 6f, }
 execute as @n[ type=minecraft:interaction, tag=pspp.npc.mouselift.interaction.hitbox, tag=aj.new, distance=..1 ] run function pspp:npc/mouselift/zzz/summon/as_interaction/hitbox
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.hitbox set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.interactions.hitbox.uuid set from storage animated_java:gu out
+summon minecraft:item_display ^0 ^3.1875 ^4 {Tags:["aj.global.bone.body.decendant","aj.global.bone.body.decendant.locator","aj.global.bone.body.tree","aj.global.bone.fork.child","aj.global.bone.fork.child.locator","aj.global.bone.fork.decendant","aj.global.bone.fork.decendant.locator","aj.global.bone.fork.tree","aj.global.bone.root.decendant","aj.global.bone.root.decendant.locator","aj.global.bone.root.tree","aj.global.entity","aj.global.locator","aj.global.node","aj.global.node.fork_mount","aj.new","pspp.npc.mouselift.bone.body.decendant","pspp.npc.mouselift.bone.body.decendant.locator","pspp.npc.mouselift.bone.body.tree","pspp.npc.mouselift.bone.fork.child","pspp.npc.mouselift.bone.fork.child.locator","pspp.npc.mouselift.bone.fork.decendant","pspp.npc.mouselift.bone.fork.decendant.locator","pspp.npc.mouselift.bone.fork.tree","pspp.npc.mouselift.bone.root.decendant","pspp.npc.mouselift.bone.root.decendant.locator","pspp.npc.mouselift.bone.root.tree","pspp.npc.mouselift.entity","pspp.npc.mouselift.locator","pspp.npc.mouselift.locator.fork_mount","pspp.npc.mouselift.node","pspp.npc.mouselift.node.fork_mount"]}
+execute as @n[ type=minecraft:item_display, tag=pspp.npc.mouselift.locator.fork_mount, tag=aj.new, distance=..8 ] run function pspp:npc/mouselift/zzz/summon/as_locator/fork_mount
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.fork_mount set from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.locators.fork_mount.uuid set from storage animated_java:gu out
 summon minecraft:item_display ^0 ^3 ^0.5 {Tags:["aj.global.entity","aj.global.locator","aj.global.node","aj.global.node.seat","aj.global.root.child","aj.global.root.child.locator","aj.new","pspp.npc.mouselift.entity","pspp.npc.mouselift.locator","pspp.npc.mouselift.locator.seat","pspp.npc.mouselift.node","pspp.npc.mouselift.node.seat"]}
 execute as @n[ type=minecraft:item_display, tag=pspp.npc.mouselift.locator.seat, tag=aj.new, distance=..4 ] run function pspp:npc/mouselift/zzz/summon/as_locator/seat
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
@@ -78,6 +83,8 @@ function animated_java:global/data_manager/write with storage animated_java:temp
 function pspp:npc/mouselift/zzz/set_default_pose
 execute if data storage animated_java:temp args.variant run function pspp:npc/mouselift/zzz/summon/zzz/variant_arg/no_variants_warning
 execute if score #success aj.i matches 0 run return fail
+execute if data storage animated_java:temp args.animation run function pspp:npc/mouselift/zzz/summon/animation_arg/process with storage animated_java:temp args
+execute if score #success aj.i matches 0 run return fail
 execute on passengers run rotate @s ~ ~
 data modify entity @s teleport_duration set value 1
 execute on passengers run data modify entity @s teleport_duration set value 1
@@ -86,11 +93,14 @@ function pspp:npc/mouselift/zzz/summon/zzz/0 with storage animated_java:temp ent
 execute store result storage animated_java:temp args.id int 1 run scoreboard players get @s aj.id
 # Data Manager: Read
 function animated_java:global/data_manager/read with storage animated_java:temp args
-function pspp:npc/mouselift/zzz/summon/zzz/1 with storage animated_java:temp entry.data.locators.seat
+function pspp:npc/mouselift/zzz/summon/zzz/1 with storage animated_java:temp entry.data.locators.fork_mount
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:temp uuids
+function pspp:npc/mouselift/zzz/summon/zzz/2 with storage animated_java:temp entry.data.locators.seat
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:temp uuids
 # Data Manager: Write
 function animated_java:global/data_manager/write with storage animated_java:temp args
-function pspp:npc/mouselift/zzz/summon/zzz/2 with storage animated_java:temp entry.data.interactions
+function pspp:npc/mouselift/zzz/summon/zzz/3 with storage animated_java:temp entry.data.interactions
 execute at @s run function pspp:npc/mouselift/zzz/summon/on_summon/rig
 tag @s remove aj.new
 execute on passengers run tag @s remove aj.new
+execute on passengers run ride @s dismount
