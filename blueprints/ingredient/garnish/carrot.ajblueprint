@@ -12,7 +12,6 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/carrot",
-		"collection": "./ingredients.bpcollection",
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
 		"data_pack": "../../datapacks/animated_java",

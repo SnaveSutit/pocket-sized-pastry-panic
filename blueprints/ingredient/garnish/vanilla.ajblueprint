@@ -12,7 +12,6 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/vanilla",
-		"collection": "./ingredients.bpcollection",
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
 		"data_pack": "../../datapacks/animated_java",
@@ -678,14 +677,14 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": false,
+			"isOpen": true,
 			"primary_selected": false
 		}
 	],
 	"outliner": [
 		{
 			"uuid": "1a02002d-cdfd-5f9a-56cb-b2ae2ef24e48",
-			"isOpen": false,
+			"isOpen": true,
 			"children": [
 				"8997fed2-ddd5-653e-2da1-b192642c3e5b",
 				"3a9a299f-2f20-f6bc-77db-2b04c20db376",

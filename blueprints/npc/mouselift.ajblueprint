@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"format": "animated-java:format/blueprint",
-		"format_version": "1.12.0",
+		"format_version": "1.11.0",
 		"uuid": "696c7944-a64a-ced6-4b37-5b2cd7fcec1a",
-		"save_location": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/blueprints/npc/mouselift.ajblueprint",
+		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\npc\\mouselift.ajblueprint",
 		"last_used_blueprint_id": "pspp:npc/mouselift"
 	},
 	"resolution": {
@@ -4354,7 +4354,7 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": false,
+			"isOpen": true,
 			"primary_selected": false
 		},
 		{
@@ -5064,7 +5064,7 @@
 					"children": [
 						{
 							"uuid": "0fedca3f-0867-f5a6-dc2b-072995da2f88",
-							"isOpen": false,
+							"isOpen": true,
 							"children": [
 								"ad87c08c-7247-30cb-2d85-b7a2de888171",
 								"fabe4167-4368-2b1f-5055-56427c2c317c",
@@ -5300,7 +5300,6 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
-			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,
@@ -5364,7 +5363,6 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
-			"palette_strip": {},
 			"is_texture_slot": true,
 			"slot_textures": ["d4fe7b5c-4581-231d-e577-c44f724cfc39", "25987d5d-fa2a-249a-69b3-b9f00e0c4d69"],
 			"visible": true,
@@ -5400,7 +5398,6 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
-			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,
@@ -5437,7 +5434,6 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
-			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,
@@ -6570,7 +6566,7 @@
 			"override": false,
 			"length": 0.1,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,

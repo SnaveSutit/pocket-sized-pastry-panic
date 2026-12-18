@@ -12,7 +12,6 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/chocolate",
-		"collection": "./ingredients.bpcollection",
 		"render_box": [48, 48],
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
@@ -635,7 +634,7 @@
 			"override": false,
 			"length": 0.6,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,

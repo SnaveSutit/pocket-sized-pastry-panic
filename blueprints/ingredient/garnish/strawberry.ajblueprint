@@ -12,7 +12,6 @@
 	},
 	"blueprint_settings": {
 		"blueprint_id": "pspp:ingredient/strawberry",
-		"collection": "./ingredients.bpcollection",
 		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
 		"data_pack": "../../datapacks/animated_java",
@@ -3909,7 +3908,7 @@
 			"to": [4.23643, 21.58062, 17.00975],
 			"autouv": 0,
 			"color": 4,
-			"rotation": [180, 40, 180],
+			"rotation": [-180, 40, 180],
 			"origin": [0, 9.69878, 0],
 			"faces": {
 				"north": {
@@ -3961,7 +3960,7 @@
 			"to": [1.96506, 21.58062, 17.85186],
 			"autouv": 0,
 			"color": 4,
-			"rotation": [180, 65, 180],
+			"rotation": [-180, 65, 180],
 			"origin": [0, 9.69878, 0],
 			"faces": {
 				"north": {
@@ -4963,7 +4962,7 @@
 			"override": false,
 			"length": 0.6,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,
