@@ -59,6 +59,8 @@ function reset_player {
 	gamemode adventure @s
 	tag @s remove game_manager.queued
 	reset @s game_manager.game_id
+	# Drops any carried ingredients, see `ingredient.mcb` tick.
+	set @s pspp.ingredient.link_id 0
 	tp @s 1.0 20 38.0 180 0
 	function player:remove_movement_attributes
 	function player:apply_movement_attributes

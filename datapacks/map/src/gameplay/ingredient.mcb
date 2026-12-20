@@ -3,11 +3,16 @@ import /execute.mcbt
 import /debug.mcbt
 
 # Ingredients will ride any nearby entity tagged with `pspp.ingredient_mount` when not being carried.
+# A player carries up to `max_stack` ingredients. Every ingredient in the stack shares the player's link_id.
+# The bottom one follows the player, and each one above it is teleported on top of the one below, using `stack_height` from the ingredient config.
 
 function load minecraft:load {
-	# If link_id is 0, then the ingredient is either not being carried, or is on top of another ingredient in a stack.
+	# If link_id is 0, then the ingredient is not being carried.
 	create pspp.ingredient.link_id
+	# Position in the carried stack, 1 is the bottom.
+	create pspp.ingredient.stack_index
 	create pspp.ingredient.was_on_ground
+	create pspp.ingredient.deaths deathCount
 
 	add #pspp.ingredient.last_link_id v 0
 
@@ -63,20 +68,40 @@ dir summon {
 
 
 function tick {
+	# Dying drops the stack. The sweep below releases the ingredients.
+	as @a if score @s pspp.ingredient.deaths matches 1.. run {
+		set @s pspp.ingredient.link_id 0
+		set @s pspp.ingredient.deaths 0
+	}
+
 	as @a[gamemode=!spectator] if score @s pspp.ingredient.link_id matches 1.. at @s run {
 		tag @s add this.player
 		op #link_id v = @s pspp.ingredient.link_id
 
 		set #check v 0
 		rotated ~ 0 as @e[type=item_display,tag=pspp.ingredient.root] if score @s pspp.ingredient.link_id = #link_id v run {
-			tp @s ^ ^2.5 ^1 ~ ~
+			tag @s add this.held
 			set #check v 1
+			if score @s pspp.ingredient.stack_index matches 1 run tp @s ^ ^2.5 ^1 ~ ~
 		}
 		if score #check v matches 0 run \
 			set @s pspp.ingredient.link_id 0
 
+		# Lift each ingredient onto the one below it, bottom first.
+		REPEAT ([1, 2]) as below {
+			as @e[type=item_display,tag=pspp.ingredient.root] \
+				if score @s pspp.ingredient.link_id = #link_id v \
+				if score @s pspp.ingredient.stack_index matches <%below%> \
+				at @s run function ./lift_above
+		}
+
 		tag @s remove this.player
 	}
+
+	# Release ingredients that lost their carrier (left the game, died or is spectating).
+	as @e[type=item_display,tag=pspp.ingredient.root,tag=!this.held] unless score @s pspp.ingredient.link_id matches 0 run \
+		function ./release
+	tag @e[type=item_display,tag=this.held] remove this.held
 
 	as @e[type=item_display,tag=pspp.ingredient.root] run {
 		if score @s pspp.ingredient.was_on_ground matches 0 if predicate gameplay:ingredient/on_ground at @s run return run {
@@ -162,7 +187,7 @@ function dismount_physics {
 }
 
 
-#> Stacks an ingredient on the player if they have the capacity to carry it.
+#> Picks up the ingredient, or drops/throws the bottom ingredient of the player's stack.
 #
 # Expects to be run as the interaction hitbox of the ingredient. Use `target` or `attacker` to reference the player.
 function grab {
@@ -173,6 +198,14 @@ function grab {
 
 	# Failed to get player link ID
 	if score #link_id v matches -1 run return 0
+
+	# Get current link ID for the ingredient
+	set #current_link_id v -1
+	function animated_java:global/as_root {command: \
+		'scoreboard players operation #current_link_id v = @s pspp.ingredient.link_id'}
+
+	# Carried by someone else
+	if score #current_link_id v matches 1.. unless score #current_link_id v = #link_id v run return 0
 
 	if score #link_id v matches 0 run return run {
 		# debug message [{text: 'Player is not holding an ingredient'}]
@@ -185,44 +218,116 @@ function grab {
 		on attacker run op @s pspp.ingredient.link_id = #pspp.ingredient.last_link_id v
 	}
 
-	if score #link_id v matches 1.. run return run {
-		# debug message [{text: 'Player is holding an ingredient'}]
-		# Get current link ID for the ingredient
-		set #current_link_id v -1
+	# Clicked a free ingredient while carrying a stack, add it to the bottom of the stack.
+	if score #current_link_id v matches 0 run return run {
+		set #count v 0
+		as @e[type=item_display,tag=pspp.ingredient.root] if score @s pspp.ingredient.link_id = #link_id v run \
+			add #count v 1
+		if score #count v >= #pspp.ingredient.max_stack v run return 0
+
+		on target run tag @s add this.carrier
+		on attacker run tag @s add this.carrier
+
 		function animated_java:global/as_root {command: \
-			'scoreboard players operation #current_link_id v = @s pspp.ingredient.link_id'}
+			'function gameplay:ingredient/stack'}
 
-		if score #current_link_id v = #link_id v run {
-			# debug message [{text: 'Ingredient link ID matches player link ID, dropping ingredient'}]
-
-			tag @s add this.hitbox
-
-			on target \
-				positioned ^ ^ ^2.5 \
-				as @e[type=interaction,tag=this.hitbox,limit=1] \
-				run function animated_java:global/as_root {command:'function gameplay:ingredient/drop'}
-
-			on attacker positioned ^ ^ ^2.5 run {
-				function player:get_motion
-				as @e[type=interaction,tag=this.hitbox,limit=1] \
-					run function animated_java:global/as_root {command:'function gameplay:ingredient/throw'}
-			}
-
-			tag @s remove this.hitbox
-		}
+		tag @a[tag=this.carrier] remove this.carrier
 	}
+
+	# Clicked an ingredient in the player's own stack, drop or throw the bottom one, whichever one was clicked.
+	# debug message [{text: 'Ingredient link ID matches player link ID, dropping ingredient'}]
+	as @e[type=item_display,tag=pspp.ingredient.root] \
+		if score @s pspp.ingredient.link_id = #link_id v \
+		if score @s pspp.ingredient.stack_index matches 1 \
+		run tag @s add this.bottom
+
+	on target \
+		positioned ^ ^ ^2.5 \
+		as @e[type=item_display,tag=this.bottom,limit=1] \
+		run function ./drop
+
+	on attacker positioned ^ ^ ^2.5 run {
+		function player:get_motion
+		as @e[type=item_display,tag=this.bottom,limit=1] \
+			run function ./throw
+	}
+
+	tag @e[type=item_display,tag=this.bottom] remove this.bottom
 }
 
 
 function link {
 	store result score @s pspp.ingredient.link_id run add #pspp.ingredient.last_link_id v 1
+	set @s pspp.ingredient.stack_index 1
 
 	at @s run function ./dismount_physics
 }
 
 
-function drop {
+#> Adds a free ingredient to the bottom of the carried stack, pushing the rest of the stack up.
+#
+# Expects to be run as the root entity of the ingredient, with the player tagged `this.carrier` and `#link_id v` set to the player's link ID.
+function stack {
+	unless score @s pspp.ingredient.link_id matches 0 run return 0
+
+	as @e[type=item_display,tag=pspp.ingredient.root] if score @s pspp.ingredient.link_id = #link_id v run \
+		add @s pspp.ingredient.stack_index 1
+
+	op @s pspp.ingredient.link_id = #link_id v
+	set @s pspp.ingredient.stack_index 1
+
+	at @s run function ./dismount_physics
+	at @a[tag=this.carrier,limit=1] rotated ~ 0 run tp @s ^ ^2.5 ^1 ~ ~
+}
+
+
+#> Teleports the ingredient above this one on top of it.
+#
+# Expects to be run as, and at, the ingredient below, with `#link_id v` set to the carrier's link ID.
+function lift_above {
+	op #stack_above v = @s pspp.ingredient.stack_index
+	add #stack_above v 1
+
+	REPEAT(config.driven.ingredients) as ingredient {
+		if entity @s[tag=pspp.ingredient.<%ingredient.id%>] run return run {
+			as @e[type=item_display,tag=pspp.ingredient.root] \
+				if score @s pspp.ingredient.link_id = #link_id v \
+				if score @s pspp.ingredient.stack_index = #stack_above v \
+				run tp @s ~ ~<%ingredient.stack_height%> ~ ~ ~
+		}
+	}
+}
+
+
+#> Takes the ingredient out of the carried stack, and moves the ones above it down.
+#
+# Expects to be run as the root entity of the ingredient.
+function leave_stack {
+	# Stops a drop and a throw from both acting on the same ingredient in `grab`.
+	tag @s remove this.bottom
+	if score @s pspp.ingredient.link_id matches 0 run return 0
+
+	op #leaving.link_id v = @s pspp.ingredient.link_id
 	set @s pspp.ingredient.link_id 0
+	set @s pspp.ingredient.stack_index 0
+
+	as @e[type=item_display,tag=pspp.ingredient.root] if score @s pspp.ingredient.link_id = #leaving.link_id v run \
+		sub @s pspp.ingredient.stack_index 1
+}
+
+
+#> Drops the ingredient without any motion.
+#
+# Expects to be run as the root entity of the ingredient.
+function release {
+	function ./leave_stack
+
+	at @s run function ./mount_physics
+}
+
+
+function drop {
+	function ./leave_stack
 
 	at @s run function ./mount_physics
 
@@ -245,7 +350,7 @@ function drop {
 
 
 function throw {
-	set @s pspp.ingredient.link_id 0
+	function ./leave_stack
 
 	at @s run function ./mount_physics
 
