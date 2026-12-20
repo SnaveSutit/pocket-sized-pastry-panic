@@ -1,9 +1,9 @@
 {
 	"meta": {
 		"format": "animated-java:format/blueprint",
-		"format_version": "1.12.0",
+		"format_version": "1.11.0",
 		"uuid": "71d5209a-7dc7-28f9-2734-7d2ade1cf108",
-		"save_location": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/blueprints/ingredient/egg.ajblueprint",
+		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\ingredient\\egg.ajblueprint",
 		"last_used_blueprint_id": "pspp:ingredient/egg"
 	},
 	"resolution": {
@@ -1624,6 +1624,52 @@
 			"scope": 0,
 			"uuid": "2af17288-1e45-50b5-5b0b-b92f92159723",
 			"type": "animated_java:interaction"
+		},
+		{
+			"name": "cube",
+			"box_uv": false,
+			"render_order": "default",
+			"rescale": false,
+			"locked": false,
+			"shade": true,
+			"light_emission": 0,
+			"export": true,
+			"scope": 0,
+			"allow_mirror_modeling": true,
+			"from": [13.5, 21, -14],
+			"to": [27.5, 39, -14],
+			"autouv": 0,
+			"color": 7,
+			"rotation": [0, -45, 0],
+			"origin": [16, 20, -22],
+			"faces": {
+				"north": {
+					"uv": [0, 0, 16, 20],
+					"texture": "31720515-7d43-ac15-471f-119e838da98e"
+				},
+				"east": {
+					"uv": [0, 0, 0, 8],
+					"texture": null
+				},
+				"south": {
+					"uv": [0, 0, 16, 20],
+					"texture": "31720515-7d43-ac15-471f-119e838da98e"
+				},
+				"west": {
+					"uv": [0, 0, 0, 8],
+					"texture": null
+				},
+				"up": {
+					"uv": [0, 0, 8, 0],
+					"texture": null
+				},
+				"down": {
+					"uv": [0, 0, 8, 0],
+					"texture": null
+				}
+			},
+			"type": "cube",
+			"uuid": "500eba86-8bf7-bbac-51fc-4f7b7920b48a"
 		}
 	],
 	"groups": [
@@ -1696,8 +1742,8 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": false,
-			"primary_selected": true
+			"isOpen": true,
+			"primary_selected": false
 		}
 	],
 	"outliner": [
@@ -1707,7 +1753,7 @@
 			"children": [
 				{
 					"uuid": "b8fa405f-95c9-b542-a709-a91c968f2900",
-					"isOpen": false,
+					"isOpen": true,
 					"children": [
 						"db7bfb1a-e81a-6e47-d457-145b9b59951d",
 						"cb77e26f-6f6c-43b3-e62a-56bc12e5d076",
@@ -1741,19 +1787,33 @@
 						"fd0ccb9f-efc5-b805-0749-115448757571",
 						"1b3deb7f-08dd-1787-28d4-1e2af98ff14d",
 						"dca80c7f-2ab3-2c57-19da-5c2a03ad6971",
-						"93e0b0de-1fff-8295-6b24-a0b3f8006603"
+						"93e0b0de-1fff-8295-6b24-a0b3f8006603",
+						"500eba86-8bf7-bbac-51fc-4f7b7920b48a"
 					]
 				}
 			]
 		},
 		"2af17288-1e45-50b5-5b0b-b92f92159723"
 	],
-	"texture_groups": [],
+	"texture_groups": [
+		{
+			"uuid": "8bd0ec4d-c3bb-0548-b36f-32bd548ef2e2",
+			"material_config": {
+				"color_value": [255, 255, 255, 255],
+				"mer_value": [0, 0, 0],
+				"subsurface_value": 0,
+				"saved": true
+			},
+			"name": "sweat",
+			"is_material": false,
+			"palette_set": {}
+		}
+	],
 	"textures": [
 		{
 			"name": "egg.png",
 			"path": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/egg.png",
-			"relative_path": "../../resources/assets/temp/textures/item/egg.png",
+			"relative_path": "../../../../../../../../var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/resources/assets/temp/textures/item/egg.png",
 			"folder": "item",
 			"namespace": "temp",
 			"id": "0",
@@ -1779,14 +1839,119 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
-			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,
 			"internal": true,
-			"saved": true,
+			"saved": false,
 			"uuid": "43933598-6eb9-9853-ca5e-babeb2d1e9d8",
 			"source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAFK0lEQVR4AexXvY4cRRCuHSHONhy2jIQc8AwkiFcgRYQ8AwEJmSMCUiIeAJEgIqcESAQgAhASsmRLlv/kv5N19p19vvPd7cm+9X6j+Vq1NdUz3bsz6xt7LX2u7uqq6uqvqnv2CnnL/yURcPjf9xOia74YF7Lr2CnxWgmwidl5yiYxGxvLzmN+XeobCYglFNPnJBaLEdPnxM6xjRLARI6f7YvG6NRpAcZXfpjkbKRt4YsYgNZzzL05z5Hw9RCLESUg5vBycyu29Nr1OHgsidiaS4A2Lj44I4AOTBJQSa1PGVsfdAFgfXUOds2bp9h7Ni4B3gZWRxKsfmjzGgFkKdz7R0/keArvYCDBVtSzo27/j4vRdwNdANAWkrlg3BdqBORuBBJyfU6S/QwBqBArX0tyPBbRUAbwU1N3SBsQpmGNuT8l/axdV/MZAroKOqQ47QSsrYkA1amOdw6kxOZTOZ6iUktTpZrWJocHosF4ufLUpxdHbT6eTSCgKcm2wH2vp+bmHZC5xdYCATSMybLq0+pzvTh7WgDOmyR+RxDWjned0q7nznFQD7E4yQTEAmi990lcxqdM59A2tuslAfu/fTsJL7y1qF5+VFujfBfU22DdOMe3XSPWCbQPeVT7cl7mGIy6G5QEdBUOn7euYi0rTjoBqLZGJEN9DfTjxZc+uJkKs9JhfY7BL19+NmmCFzKdAM/b0b2uLsDBnXRmVJ5NSQBfeMhQCVaIIeyc+hYJQgD8PQG8uLEhAPZKQUv4ctk7WLng/Gdti71fv47+geL4J6nQ+kCScYaR9xDaA6WE0z5FeNk/OifFFOF15323EatOwK9AD7aDgs30NwQqbsPZecgn4XeGPoiN0zanb3kF2oxP4joPsEhuiNFOQKQTWCmbAKqsYddP2rydgJOWccf5FOHOM3B1x2t3ubrDuroY0y1XsoOsrMVhB1LWDBZTrDog8FdVHlXVOLq/I8CL3SMBgn3mAF8YjdB5rGxMZu6Ta77qgKObm1LCVBrVBsjoO+vvCsC5lU8f7ooG13nH7ZsS5jS0supI2vH3hDVbdD7YDvjq0r+jlMM32SBGMgHoBg+s+vb2rmjcurohAN4PwCbCd6bsPnahllVH0s76Y44DQM4D+iYTMM8my/DhQXL20j7F3vOxALH7jTXg7r3H4oEbnz+/LgR1kPRBFwDb1zYFYOfARgN5aHAtZo91fSDMm2BtB98BPKw9GPVaejbFx9/8XD4mYBiVtmAAVpeSet57ziFpoyXjYh04d2FdAF1tjLGmgbwA6Jgrxh5wwCZ4Pm9MB3iHS9GVBIDZq9c3xINXYQRmdTEGaAeJeAD0xPvvrYkGvyhctxJfEIA52XjWft55ScC8zm+CXyDg8x9/H3kHeri1KwAqC1gb2wmffHcpxEHVWMF//r8tGvw6MB6qDfz95zUBsCeA9VhuWFsUgYBFAw3Vf4aAJqZRDYAVtRJruvokxMa88OG6AFxH1QH4A9RTWn/qu5IzBHQVdEhxagSAcVQIyDkI/GL2TWv0wX4WKX70n1fWCJg30FD9XAJwl69cvi9bD3ZqONg7FEAfOKVStME9B27feSQa2E8DOeg9+hq7BPS12TLi5u4RJQC/qXWwM2fXBKAOXQCwstQ3SdjCB6Dd/s5YAM4h7d7Q9YWir8BDidtIACpBfPHTXyMPuQe1MRhfy9yYi9g3ErBI4KH4rggYSqX6ynPVAX0xO5S4qw4YSqX6ynPVAX0xO5S4qw4YSqX6ynPVAX0xu6y4i+7zCgAA///SskfsAAAABklEQVQDAMRgQr1wBTupAAAAAElFTkSuQmCC"
+		},
+		{
+			"name": "sweat",
+			"folder": "",
+			"namespace": "",
+			"id": "3",
+			"group": "8bd0ec4d-c3bb-0548-b36f-32bd548ef2e2",
+			"scope": 0,
+			"width": 16,
+			"height": 16,
+			"uv_width": 32,
+			"uv_height": 32,
+			"particle": false,
+			"use_as_default": false,
+			"layers_enabled": false,
+			"sync_to_project": "",
+			"file_format": "png",
+			"render_mode": "default",
+			"render_sides": "auto",
+			"wrap_mode": "limited",
+			"pbr_channel": "color",
+			"fps": 7,
+			"force_translucent": false,
+			"frame_time": 1,
+			"frame_order_type": "loop",
+			"frame_order": "",
+			"frame_interpolate": false,
+			"palette_generated": {},
+			"is_texture_slot": true,
+			"slot_textures": ["e47a95db-0cb6-e83e-98f4-2fa7b383d104", "57f81ced-bfb7-9061-1773-2367ac07cae2"],
+			"visible": true,
+			"internal": true,
+			"saved": true,
+			"uuid": "31720515-7d43-ac15-471f-119e838da98e"
+		},
+		{
+			"name": "sweat_no",
+			"path": "",
+			"folder": "block",
+			"namespace": "",
+			"id": "1",
+			"group": "8bd0ec4d-c3bb-0548-b36f-32bd548ef2e2",
+			"scope": 0,
+			"width": 16,
+			"height": 16,
+			"uv_width": 16,
+			"uv_height": 16,
+			"particle": false,
+			"use_as_default": false,
+			"layers_enabled": false,
+			"sync_to_project": "",
+			"file_format": "png",
+			"render_mode": "default",
+			"render_sides": "auto",
+			"wrap_mode": "limited",
+			"pbr_channel": "color",
+			"fps": 7,
+			"force_translucent": false,
+			"frame_time": 1,
+			"frame_order_type": "loop",
+			"frame_order": "",
+			"frame_interpolate": false,
+			"palette_generated": {},
+			"is_texture_slot": false,
+			"slot_textures": [],
+			"visible": true,
+			"internal": true,
+			"saved": false,
+			"uuid": "e47a95db-0cb6-e83e-98f4-2fa7b383d104",
+			"source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAJUlEQVR4AeyTsQ0AAAyCSP8/uvEGN4MHOBA4ynkAMpBBMhrw4AEAAP//uBwiawAAAAZJREFUAwBJIAAhJFoqZwAAAABJRU5ErkJggg=="
+		},
+		{
+			"name": "sweat_yes",
+			"path": "",
+			"folder": "block",
+			"namespace": "",
+			"id": "2",
+			"group": "8bd0ec4d-c3bb-0548-b36f-32bd548ef2e2",
+			"scope": 0,
+			"width": 16,
+			"height": 48,
+			"uv_width": 16,
+			"uv_height": 16,
+			"particle": false,
+			"use_as_default": false,
+			"layers_enabled": false,
+			"sync_to_project": "",
+			"file_format": "png",
+			"render_mode": "default",
+			"render_sides": "auto",
+			"wrap_mode": "limited",
+			"pbr_channel": "color",
+			"fps": 20,
+			"force_translucent": false,
+			"frame_time": 2,
+			"frame_order_type": "loop",
+			"frame_order": "",
+			"frame_interpolate": false,
+			"palette_generated": {},
+			"is_texture_slot": false,
+			"slot_textures": [],
+			"visible": true,
+			"internal": true,
+			"saved": false,
+			"uuid": "57f81ced-bfb7-9061-1773-2367ac07cae2",
+			"source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAwCAYAAAAYX/pXAAABNUlEQVR4AeyUMc5BQRSFx7+AP9GJVoHGGrADWtsQixDb0ColKjsgGiKhkqAibODJd5OZzDDPu4l2JMe7c965Z15uZs6f8X6TzSOb37LMowrLwKDX+jf1cmFPIHAGduf93Ri+JFB9WTgDNDRvT09KNcSAHWkEdK4XKzMYL1WzEAMarsezAdSYaCEG01GndDlcgx64gMhZiAHvaJj0myWeAE4DZ6ARxzTJwJg0g7cZcKnstY4dmhgXDPGnQBnOdu76+nVsV59zX9BtN4QnVCq1qtSaP2eAmGYbKqw1EAPSh0ZAE6ECR10EMUBEGgGaWWshBgRISiTtyD51MsRPWs8kgxQonBY5BzbC/ECxHKJvEAMijDABiMmE9+sNH4MY0ECYAOqYMI8TgxQoeePR8TJEnTSu+tngBQAA//8tzpiHAAAABklEQVQDAAynpWHJRoZRAAAAAElFTkSuQmCC"
 		}
 	],
 	"variants": {
@@ -1803,7 +1968,7 @@
 	"animations": [
 		{
 			"uuid": "449b93da-0dfa-20ad-3ccf-e2de334a5645",
-			"name": "idle",
+			"name": "spawn",
 			"loop": "loop",
 			"override": false,
 			"length": 1.2,
@@ -2067,15 +2232,134 @@
 							"data_points": [
 								{
 									"x": "math.cos(query.life_time * 600 + 0) * 2.5",
-									"y": "0",
+									"y": "math.cos(query.life_time * 1200 + 45) * 1.5",
 									"z": "math.cos(query.life_time * 600 - 90) * 2.5"
 								}
 							],
-							"uuid": "6dfea1d9-57c9-3c88-89eb-e12dcc9d89b1",
+							"uuid": "7bc5c8c9-61d1-d12d-e3b7-15c930a6c381",
 							"time": 0,
 							"color": -1,
 							"interpolation": "linear",
 							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				},
+				"b8fa405f-95c9-b542-a709-a91c968f2900": {
+					"name": "rotate",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"2af17288-1e45-50b5-5b0b-b92f92159723": {
+					"name": "hitbox",
+					"type": "animated_java:interaction",
+					"rotation_global": false,
+					"quaternion_interpolation": false
+				},
+				"effects": {
+					"name": "Effects",
+					"type": "effect",
+					"keyframes": [
+						{
+							"channel": "texture_slot",
+							"data_points": [
+								{
+									"texture_slots": {
+										"31720515-7d43-ac15-471f-119e838da98e": "57f81ced-bfb7-9061-1773-2367ac07cae2"
+									},
+									"execute_condition": ""
+								}
+							],
+							"uuid": "eed1164b-0ec1-ad5f-c2d3-aae10c623e1d",
+							"time": 0,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						}
+					]
+				}
+			}
+		},
+		{
+			"uuid": "71795af1-51ca-9860-172f-ff676047f148",
+			"name": "idle",
+			"loop": "loop",
+			"override": false,
+			"length": 1.6,
+			"snapping": 20,
+			"selected": true,
+			"saved": true,
+			"path": "",
+			"scope": 0,
+			"anim_time_update": "",
+			"blend_weight": "",
+			"start_delay": "",
+			"loop_delay": "0",
+			"excluded_nodes": [],
+			"preview_variants": [],
+			"preview_texture_slots": {},
+			"animators": {
+				"effects": {
+					"name": "Effects",
+					"type": "effect"
+				},
+				"e484bbbb-2730-9a67-32de-9ae86cd136aa": {
+					"name": "root",
+					"type": "bone",
+					"rotation_global": false,
+					"quaternion_interpolation": false,
+					"keyframes": [
+						{
+							"channel": "scale",
+							"data_points": [
+								{
+									"x": "1",
+									"y": "1",
+									"z": "1"
+								}
+							],
+							"uuid": "a56310db-1667-13b0-c61d-f1a5b56e30dc",
+							"time": 0,
+							"color": -1,
+							"uniform": true,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						},
+						{
+							"channel": "scale",
+							"data_points": [
+								{
+									"x": "0.95",
+									"y": "0.95",
+									"z": "0.95"
+								}
+							],
+							"uuid": "4e90e124-2e8b-bcc8-f997-d9cc7b65c617",
+							"time": 0.8,
+							"color": -1,
+							"uniform": true,
+							"interpolation": "linear",
+							"easing": "easeInOutSine",
+							"easingArgs": []
+						},
+						{
+							"channel": "scale",
+							"data_points": [
+								{
+									"x": "1",
+									"y": "1",
+									"z": "1"
+								}
+							],
+							"uuid": "f3611325-78ce-f8e4-1a72-7bce1efe03a0",
+							"time": 1.6,
+							"color": -1,
+							"uniform": true,
+							"interpolation": "linear",
+							"easing": "easeInOutSine",
 							"easingArgs": []
 						}
 					]
