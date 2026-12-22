@@ -1,0 +1,183 @@
+{
+	"meta": {
+		"format": "animated-java:format/blueprint",
+		"format_version": "1.11.0",
+		"uuid": "cddf9f52-3201-bfae-0343-5188c86e45f0",
+		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\display\\order_bottom.ajblueprint",
+		"last_used_blueprint_id": ""
+	},
+	"resolution": {
+		"width": 64,
+		"height": 64
+	},
+	"blueprint_settings": {
+		"blueprint_id": "pspp:order_bottom",
+		"resource_pack": "../../resources",
+		"data_pack": "../../datapacks/animated_java"
+	},
+	"elements": [
+		{
+			"name": "paper",
+			"box_uv": false,
+			"render_order": "default",
+			"rescale": false,
+			"locked": false,
+			"shade": true,
+			"light_emission": 0,
+			"export": true,
+			"scope": 0,
+			"allow_mirror_modeling": true,
+			"from": [-32, -6, 0],
+			"to": [32, 0, 0],
+			"autouv": 0,
+			"color": 4,
+			"origin": [0, 0, 0],
+			"faces": {
+				"north": {
+					"uv": [0, 6, 64, 0],
+					"texture": "5d83f9b5-a87e-5aa1-83d6-fa8ba718fd62"
+				},
+				"east": {
+					"uv": [0, 3, 0, 0],
+					"texture": null
+				},
+				"south": {
+					"uv": [0, 6, 64, 0],
+					"texture": "5d83f9b5-a87e-5aa1-83d6-fa8ba718fd62"
+				},
+				"west": {
+					"uv": [0, 3, 0, 0],
+					"texture": null
+				},
+				"up": {
+					"uv": [0, 0, 32, 0],
+					"texture": null
+				},
+				"down": {
+					"uv": [0, 0, 32, 0],
+					"texture": null
+				}
+			},
+			"type": "cube",
+			"uuid": "2c3902be-c42c-600d-91c4-3353073197ea"
+		}
+	],
+	"groups": [
+		{
+			"name": "root",
+			"uuid": "18746084-05e4-209f-a7a7-55c131ae795d",
+			"export": true,
+			"locked": false,
+			"scope": 0,
+			"selected": false,
+			"visibility": true,
+			"_static": {
+				"properties": {},
+				"temp_data": {}
+			},
+			"origin": [0, 0, 0],
+			"rotation": [0, 0, 0],
+			"color": 0,
+			"onSummonFunction": "",
+			"configs": {
+				"default": {},
+				"variants": {}
+			},
+			"itemModelProperties": {
+				"tints": []
+			},
+			"children": [],
+			"reset": false,
+			"shade": true,
+			"mirror_uv": false,
+			"autouv": 0,
+			"isOpen": true,
+			"primary_selected": false
+		}
+	],
+	"outliner": [
+		{
+			"uuid": "18746084-05e4-209f-a7a7-55c131ae795d",
+			"isOpen": true,
+			"children": ["2c3902be-c42c-600d-91c4-3353073197ea"]
+		}
+	],
+	"texture_groups": [],
+	"textures": [
+		{
+			"name": "base",
+			"path": "",
+			"folder": "block",
+			"namespace": "",
+			"id": "0",
+			"group": "",
+			"scope": 0,
+			"width": 32,
+			"height": 32,
+			"uv_width": 32,
+			"uv_height": 32,
+			"particle": false,
+			"use_as_default": false,
+			"layers_enabled": true,
+			"sync_to_project": "",
+			"file_format": "png",
+			"render_mode": "default",
+			"render_sides": "auto",
+			"wrap_mode": "limited",
+			"pbr_channel": "color",
+			"fps": 7,
+			"force_translucent": false,
+			"frame_time": 1,
+			"frame_order_type": "loop",
+			"frame_order": "",
+			"frame_interpolate": false,
+			"palette_generated": {},
+			"is_texture_slot": false,
+			"slot_textures": [],
+			"visible": true,
+			"internal": true,
+			"saved": false,
+			"uuid": "5d83f9b5-a87e-5aa1-83d6-fa8ba718fd62",
+			"layers": [
+				{
+					"type": "pixel_layer",
+					"name": "layer",
+					"parent_uuid": "",
+					"offset": [0, 0],
+					"scale": [1, 1],
+					"opacity": 100,
+					"visible": true,
+					"blend_mode": "default",
+					"width": 32,
+					"height": 32,
+					"data_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAC2ElEQVR4AeyXz0tUURTHz9yN0SKjKEiwCLRNBDK6CBdFQRBBRGDLNrWINi1aB9FfEa3bDhEEEQRFLaSFihARpBQhFBSFuhBnNb7Pdb7jeT/UeTPOrBQ+nnvPPfd8zzv3+mYMs8/uN+DFoxsNsB7/oAFoQpDeqeEhg4Xa44YgQLCpDNonq5xogHTDz6VfGqfswMFBOzY82mJi8qKVwe9lrOSHjh43wId2ICkTBaz++2Pwd2lBro5sfW3FBLnICTwYkBTtwCIT4YtRAqzWd7LECR9HTuH9aAcWcMqSQC1SpazjF8yLIL6IolhyoZnqAA4FE8DYJ2S+l8QO8LQ+KYKaqwjNWQPNu7Vot/4MfTJEhPfv5ZgLSb5YQPZJWegXQZX0S9DroB07wMAv9HMcC+inYFZrv4DYAf4es63p9VyasYBeixXl5z2DPxagCY6ydPsOiQWUEUXQU2ZvUWzbBUjUJ6Fz4H3tjsnHPUgVgFPwSSXwkRgxD75OIK/2xQJwAG9EoQA+oiUqXzcWHfajQ95AGzwsevT03tfpWOLsRxMbRqeeVKgGPs/PG18UWQQC8FMEkMAzM/3BQD7GQCzIL0tuUN6T1x5WwvrM88bZ8UmrXpmym3ceREYuXzeo3rprwBgYEwfsOX/pqp0bG8t9c6a1wEMAxwjEAj7gq3q8AwNHhswOD25BiZ7lFTPR9LPnxOkzhlDTlTNaoxuQC0gcgUSJNUMgDgp+UVzGvTj30ebe1kztRaCIzLbUlOONHWh5KUK0nM0BRTjikSTHRmtpZzOqbYM4wekCnACLOVRcYhffvYod4NJxeWn3bigfcRqH+v/kXzMJy5u1iWD2iEaqF+LF5VKBb392u+YIg+bYzQ4kAvXvXw14shzJeXPmQMHA5t8/vmFybFcMft0ZbQoHJm5XuExfZqft9cua0U4tck7g58QBez69fxPjiQH2go+XIJY1vQeIGb/3tLIBAAD//80kivkAAAAGSURBVAMArDI2HXwqAYEAAAAASUVORK5CYII="
+				},
+				{
+					"type": "pixel_layer",
+					"name": "pasted",
+					"parent_uuid": "",
+					"offset": [16, 24],
+					"scale": [1, 1],
+					"opacity": 100,
+					"visible": true,
+					"blend_mode": "default",
+					"width": 16,
+					"height": 7,
+					"data_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAHCAYAAAABIM1CAAAAjElEQVR4AYyQMQqDQBBFh2kCKZIiJF3KlAFvmBvkJNb2NlYWgqWddoqFFoKV8oqBRUZ04TGz8/9fhtUq/i118ndBA9Ppt+jlepe9Y9o8DQKeT7umEsDg4YVsNvat6PP9kdvjZbPTlTBmzbNUyqIQ1j2CAOCjgn6jSCBcH8GDIISahhfr9x5jzn+BeVcAAAD//zhgxUQAAAAGSURBVAMARn104yZkmLwAAAAASUVORK5CYII="
+				}
+			],
+			"source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAC2ElEQVR4AeyXz0tUURTHz9yN0SKjKEiwCLRNBDK6CBdFQRBBRGDLNrWINi1aB9FfEa3bDhEEEQRFLaSFihARpBQhFBSFuhBnNb7Pdb7jeT/UeTPOrBQ+nnvPPfd8zzv3+mYMs8/uN+DFoxsNsB7/oAFoQpDeqeEhg4Xa44YgQLCpDNonq5xogHTDz6VfGqfswMFBOzY82mJi8qKVwe9lrOSHjh43wId2ICkTBaz++2Pwd2lBro5sfW3FBLnICTwYkBTtwCIT4YtRAqzWd7LECR9HTuH9aAcWcMqSQC1SpazjF8yLIL6IolhyoZnqAA4FE8DYJ2S+l8QO8LQ+KYKaqwjNWQPNu7Vot/4MfTJEhPfv5ZgLSb5YQPZJWegXQZX0S9DroB07wMAv9HMcC+inYFZrv4DYAf4es63p9VyasYBeixXl5z2DPxagCY6ydPsOiQWUEUXQU2ZvUWzbBUjUJ6Fz4H3tjsnHPUgVgFPwSSXwkRgxD75OIK/2xQJwAG9EoQA+oiUqXzcWHfajQ95AGzwsevT03tfpWOLsRxMbRqeeVKgGPs/PG18UWQQC8FMEkMAzM/3BQD7GQCzIL0tuUN6T1x5WwvrM88bZ8UmrXpmym3ceREYuXzeo3rprwBgYEwfsOX/pqp0bG8t9c6a1wEMAxwjEAj7gq3q8AwNHhswOD25BiZ7lFTPR9LPnxOkzhlDTlTNaoxuQC0gcgUSJNUMgDgp+UVzGvTj30ebe1kztRaCIzLbUlOONHWh5KUK0nM0BRTjikSTHRmtpZzOqbYM4wekCnACLOVRcYhffvYod4NJxeWn3bigfcRqH+v/kXzMJy5u1iWD2iEaqF+LF5VKBb392u+YIg+bYzQ4kAvXvXw14shzJeXPmQMHA5t8/vmFybFcMft0ZbQoHJm5XuExfZqft9cua0U4tck7g58QBez69fxPjiQH2go+XIJY1vQeIGb/3tLIBAAD//80kivkAAAAGSURBVAMArDI2HXwqAYEAAAAASUVORK5CYII="
+		}
+	],
+	"variants": {
+		"default": {
+			"name": "default",
+			"display_name": "Default",
+			"uuid": "ab90f4c6-f605-911f-9e4f-f6a9fb64a69c",
+			"slot_textures": {},
+			"excluded_nodes": [],
+			"is_default": true
+		},
+		"list": []
+	}
+}
