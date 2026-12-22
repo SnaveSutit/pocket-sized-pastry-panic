@@ -185,7 +185,7 @@
 			"pbr_channel": "color",
 			"fps": 20,
 			"force_translucent": false,
-			"frame_time": 3,
+			"frame_time": 4,
 			"frame_order_type": "loop",
 			"frame_order": "",
 			"frame_interpolate": false,
