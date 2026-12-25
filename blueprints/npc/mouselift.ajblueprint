@@ -4493,7 +4493,7 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": false,
+			"isOpen": true,
 			"primary_selected": false
 		},
 		{
@@ -4941,7 +4941,7 @@
 			"shade": true,
 			"mirror_uv": false,
 			"autouv": 0,
-			"isOpen": false,
+			"isOpen": true,
 			"primary_selected": false
 		},
 		{
@@ -5133,7 +5133,7 @@
 						},
 						{
 							"uuid": "0fe26b1f-56a4-bd05-e385-f989fe974237",
-							"isOpen": false,
+							"isOpen": true,
 							"children": [
 								{
 									"uuid": "58e940f7-90da-d55c-bfef-7f26063a1c0d",
@@ -5183,7 +5183,7 @@
 						},
 						{
 							"uuid": "378d4bdc-8450-e320-5a21-b75ba94b0e57",
-							"isOpen": false,
+							"isOpen": true,
 							"children": [
 								{
 									"uuid": "146a87a5-4df9-0d8a-e9d2-fa1fde63dd52",
@@ -6566,7 +6566,7 @@
 			"override": false,
 			"length": 0.1,
 			"snapping": 20,
-			"selected": true,
+			"selected": false,
 			"saved": true,
 			"path": "",
 			"scope": 0,
