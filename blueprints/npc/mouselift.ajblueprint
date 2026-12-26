@@ -4055,7 +4055,7 @@
 			"pivotOffset": [0, 0, 0],
 			"scale": [71, 96, 71],
 			"color": 0,
-			"visibility": true,
+			"visibility": false,
 			"locked": false,
 			"export": true,
 			"onSummonFunction": "",
