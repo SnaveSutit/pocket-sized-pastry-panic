@@ -9,6 +9,7 @@
 		{
 			"from": [-11, -2, 11.15],
 			"to": [11, 2, 15.15],
+			"light_emission": 1,
 			"rotation": {"angle": -45, "axis": "x", "origin": [0, 0, 13.15]},
 			"faces": {
 				"north": {"uv": [2, 0, 13, 2], "texture": "#0"},
@@ -22,6 +23,7 @@
 		{
 			"from": [10, -1.5, 13.15],
 			"to": [16, 8.5, 13.15],
+			"light_emission": 1,
 			"rotation": {"angle": 18.5, "axis": "x", "origin": [16, 0, 13.15]},
 			"faces": {
 				"north": {"uv": [13, 0, 16, 5], "texture": "#0"},
@@ -31,6 +33,7 @@
 		{
 			"from": [-16, -1.5, 13.15],
 			"to": [-10, 8.5, 13.15],
+			"light_emission": 1,
 			"rotation": {"angle": 18.5, "axis": "x", "origin": [16, 0, 13.15]},
 			"faces": {
 				"north": {"uv": [16, 0, 13, 5], "texture": "#0"},
