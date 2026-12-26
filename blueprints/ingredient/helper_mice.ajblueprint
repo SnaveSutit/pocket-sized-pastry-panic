@@ -265,7 +265,6 @@
 			"to": [5, 17, -3],
 			"autouv": 0,
 			"color": 7,
-			"visibility": false,
 			"rotation": [-20.75357, -43.07952, 14.51082],
 			"origin": [0, 16.4, -8],
 			"faces": {
@@ -312,7 +311,6 @@
 			"to": [-5, 12, -13],
 			"autouv": 0,
 			"color": 7,
-			"visibility": false,
 			"rotation": [-20.75357, -43.07952, 14.51082],
 			"origin": [0, 16.4, -8],
 			"faces": {
@@ -359,7 +357,6 @@
 			"to": [4.6, 16.6, -3.4],
 			"autouv": 0,
 			"color": 7,
-			"visibility": false,
 			"rotation": [-20.75357, -43.07952, 14.51082],
 			"origin": [0, 16.4, -8],
 			"faces": {

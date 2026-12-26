@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "temp:item/launch_pad",
+    "tints": [{ "type": "minecraft:constant", "value": 12632260 }]
+  }
+}
