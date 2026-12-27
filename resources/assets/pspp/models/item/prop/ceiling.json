@@ -1,0 +1,42 @@
+{
+	"format_version": "26.3",
+	"texture_size": [128, 64],
+	"textures": {
+		"0": "pspp:item/prop/ceiling",
+		"particle": "pspp:item/prop/ceiling"
+	},
+	"elements": [
+		{
+			"from": [-10, 8, 19],
+			"to": [25, 8, 21],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.5, 8, 8]},
+			"faces": {
+				"down": {"uv": [0, 1, 12, 2], "texture": "#0", "tintindex": 0}
+			}
+		},
+		{
+			"from": [-10, 8, 11],
+			"to": [25, 8, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.5, 8, 8]},
+			"faces": {
+				"down": {"uv": [0, 0, 12, 1], "texture": "#0", "tintindex": 0}
+			}
+		},
+		{
+			"from": [-10, 8, 3],
+			"to": [25, 8, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.5, 8, 8]},
+			"faces": {
+				"down": {"uv": [0, 0, 12, 1], "texture": "#0", "tintindex": 0}
+			}
+		},
+		{
+			"from": [-10, 8, -5],
+			"to": [25, 8, -3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.5, 8, 8]},
+			"faces": {
+				"down": {"uv": [0, 1, 12, 2], "texture": "#0", "tintindex": 0}
+			}
+		}
+	]
+}
