@@ -1156,8 +1156,8 @@ data/player_data/function/set_player_data.mcfunction:a423db6e8b83d87ea8b22c82643
 data/map/function/zzz/0.mcfunction:ca58748a1a1becfac1896a0239839bc707bb9c0a
 data/map/function/load.mcfunction:be0148c1bfdd7ff93860a9524aabb0301ec8a290
 data/map/function/is_world_loaded.mcfunction:bd7a467a3927f82cafb452555b0d579c33484a9b
-data/map/function/setup.mcfunction:088290d08bb937afa9bf23f10a02afa182c1f9c8
-data/map/function/teardown.mcfunction:78a04dbdfd526684ab94c1358792e11549e66bd4
+data/map/function/setup.mcfunction:579634214cefa1eed72823bb0d8926f1d94c156b
+data/map/function/teardown.mcfunction:9f048838f8ec7a7a8dd85f89b4362a1e77d3d81b
 data/map/function/reset.mcfunction:bb7f1a7b9eb7a96efaa9a818524b6ced3e9b3f93
 data/map/function/tick.mcfunction:800c2964f5844e819a88889e82edcda22264c3f7
 data/map/function/second.mcfunction:b804a04a1043fa2325a00c76d35f90916ca40277
