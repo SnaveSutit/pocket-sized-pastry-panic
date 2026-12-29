@@ -35,6 +35,8 @@ function animated_java:global/data_manager/write with storage animated_java:temp
 function pspp:station/launch_pad/zzz/set_default_pose
 execute if data storage animated_java:temp args.variant run function pspp:station/launch_pad/zzz/summon/zzz/variant_arg/no_variants_warning
 execute if score #success aj.i matches 0 run return fail
+execute if data storage animated_java:temp args.texture_slots run function pspp:station/launch_pad/zzz/summon/zzz/texture_slots_arg/no_texture_slots_warning
+execute if score #success aj.i matches 0 run return fail
 execute if data storage animated_java:temp args.animation run function pspp:station/launch_pad/zzz/summon/animation_arg/process with storage animated_java:temp args
 execute if score #success aj.i matches 0 run return fail
 execute on passengers run rotate @s ~ ~

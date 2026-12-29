@@ -5,5 +5,5 @@ execute if score @s aj.tween_duration matches 0 on passengers run data modify en
 execute if score @s aj.tween_duration matches ..0 if entity @s[tag=aj.pause_after_tween] run return run function pspp:station/launch_pad/animations/launch/zzz/pause_after_tween
 execute store result storage animated_java:temp args.frame int 1 run scoreboard players get @s pspp.station.launch_pad.launch.frame
 function pspp:station/launch_pad/animations/launch/zzz/apply_frame with storage animated_java:temp args
-execute if score @s pspp.station.launch_pad.launch.frame matches 77.. run return run function pspp:station/launch_pad/animations/launch/pause
+execute if score @s pspp.station.launch_pad.launch.frame matches 110.. run return run function pspp:station/launch_pad/animations/launch/pause
 scoreboard players add @s pspp.station.launch_pad.launch.frame 1

@@ -1004,7 +1004,7 @@
 			"name": "launch",
 			"loop": "hold",
 			"override": false,
-			"length": 3.85,
+			"length": 5.5,
 			"snapping": 20,
 			"selected": true,
 			"saved": true,
@@ -1101,7 +1101,54 @@
 							"time": 3,
 							"color": -1,
 							"interpolation": "linear",
-							"easing": "easeInOutQuad"
+							"easing": "easeInQuad"
+						},
+						{
+							"channel": "position",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "-112",
+									"z": "0"
+								}
+							],
+							"uuid": "c5ed4f1f-9697-3d7b-3123-34cae5aae865",
+							"time": 3.5,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						},
+						{
+							"channel": "position",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "-112",
+									"z": "0"
+								}
+							],
+							"uuid": "3b8cb759-4cce-5399-0a0b-3545efc913a3",
+							"time": 4,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "linear",
+							"easingArgs": []
+						},
+						{
+							"channel": "position",
+							"data_points": [
+								{
+									"x": "0",
+									"y": "-48",
+									"z": "0"
+								}
+							],
+							"uuid": "411e4d84-1351-6f03-346e-146ce0da3e4c",
+							"time": 5,
+							"color": -1,
+							"interpolation": "linear",
+							"easing": "easeOutCubic"
 						}
 					]
 				},
@@ -1176,7 +1223,7 @@
 							"color": -1,
 							"uniform": true,
 							"interpolation": "linear",
-							"easing": "easeInOutQuad"
+							"easing": "easeInQuad"
 						}
 					]
 				},
@@ -1228,7 +1275,7 @@
 								}
 							],
 							"uuid": "0eb4d646-c7b8-043e-8cef-0300d27870e7",
-							"time": 3,
+							"time": 3.5,
 							"color": -1,
 							"interpolation": "linear",
 							"easing": "easeInBack",
@@ -1244,11 +1291,10 @@
 								}
 							],
 							"uuid": "93603ad6-225c-4a44-3f8b-55233abb57a5",
-							"time": 3.85,
+							"time": 3.55,
 							"color": -1,
 							"interpolation": "linear",
-							"easing": "easeInBounce",
-							"easingArgs": [0.1]
+							"easing": "linear"
 						}
 					]
 				},
@@ -1300,7 +1346,7 @@
 								}
 							],
 							"uuid": "c751dfb7-2e00-8ccb-4f2d-b8e7a8ef37d6",
-							"time": 3,
+							"time": 3.5,
 							"color": -1,
 							"interpolation": "linear",
 							"easing": "linear",
@@ -1316,11 +1362,10 @@
 								}
 							],
 							"uuid": "047be97b-c9c8-69bb-a076-1f15de2daea3",
-							"time": 3.85,
+							"time": 3.55,
 							"color": -1,
 							"interpolation": "linear",
-							"easing": "easeInBounce",
-							"easingArgs": [0.1]
+							"easing": "linear"
 						}
 					]
 				},
@@ -1372,7 +1417,7 @@
 								}
 							],
 							"uuid": "f17c5cd4-131f-47c6-a7ae-202235a9490e",
-							"time": 3,
+							"time": 3.5,
 							"color": -1,
 							"interpolation": "linear",
 							"easing": "easeInBack",
@@ -1388,11 +1433,10 @@
 								}
 							],
 							"uuid": "2a369a7a-68fd-652a-89a4-2df1eb3a50e7",
-							"time": 3.85,
+							"time": 3.55,
 							"color": -1,
 							"interpolation": "linear",
-							"easing": "easeInBounce",
-							"easingArgs": [0.1]
+							"easing": "linear"
 						}
 					]
 				},
@@ -1430,11 +1474,10 @@
 								}
 							],
 							"uuid": "1d546522-09b0-05c5-7030-8987cd181fec",
-							"time": 3.85,
+							"time": 5.5,
 							"color": -1,
 							"interpolation": "linear",
-							"easing": "linear",
-							"easingArgs": []
+							"easing": "linear"
 						}
 					]
 				}
