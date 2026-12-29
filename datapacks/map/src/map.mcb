@@ -161,6 +161,13 @@ function teardown {
 }
 
 
+function show_managed_entities {
+	as @e[tag=pspp.decoration] run data modify entity @s Glowing set value true
+	as @e[tag=pspp.fade] run data modify entity @s Glowing set value true
+	as @e[tag=pspp.fireplace_fire] run data modify entity @s Glowing set value true
+}
+
+
 function reset {
 	function ./teardown
 
