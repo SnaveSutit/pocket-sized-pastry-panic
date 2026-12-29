@@ -14,7 +14,7 @@ function summon {
 			} \
 		}, \
 		transformation: { \
-			translation: [0f, 1f, 0f], \
+			translation: [0f, 0f, 0f], \
 			left_rotation: [0f, 0f, 0f, 1f], \
 			right_rotation: [0f, 0f, 0f, 1f], \
 			scale: [2f, 2f, 2f] \
@@ -22,24 +22,29 @@ function summon {
 		width: 6f, \
 		height: 1f, \
 		view_range: 4f, \
+		interpolation_duration: 2, \
 	}
 	$as $(uuid) \
 		run rotate @s ~ ~
 }
 
+
 function setup {
-	REPEAT(config.driven.tray_drop_points) as drop_point {
+	REPEAT(config.driven.tray_drop_points) as dp {
 		execute \
-			positioned <%drop_point.position%> \
-			rotated <%drop_point.rotation%> 0 \
-			run function ./summon {uuid: '<%drop_point.uuid%>'}
+			positioned <%dp.position%> \
+			rotated <%dp.rotation%> 0 \
+			run function ./summon {uuid: '<%dp.uuid%>'}
 	}
 }
+
 
 function teardown {
 	kill @e[type=item_display,tag=pspp.tray_drop_point]
 }
 
+
+## Mounts the executing entity on the nearest tray drop point
 function mount_on_nearest {
 	on vehicle run return 0
 
@@ -48,5 +53,15 @@ function mount_on_nearest {
 
 	on vehicle on passengers run \
 		playsound minecraft:block.note_block.hat block @a[distance=..20] ~ ~ ~ 1 2
+}
 
+
+## Hides a tray drop point by scaling it to 0
+function hide {
+	data modify entity @s transformation.scale set value [0f, 0f, 0f]
+}
+
+## Shows a hidden tray drop point
+function show {
+	data modify entity @s transformation.scale set value [2f, 2f, 2f]
 }

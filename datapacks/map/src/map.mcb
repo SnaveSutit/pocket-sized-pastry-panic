@@ -99,6 +99,7 @@ function setup {
 	function gameplay:station/cutting_board/setup
 	function gameplay:station/dough_mixer/setup
 	function gameplay:station/frosting_mixer/setup
+	function gameplay:station/launch_pad/setup
 
 	## Ingredients
 	function gameplay:ingredient/setup
@@ -145,6 +146,7 @@ function teardown {
 	function gameplay:station/cutting_board/teardown
 	function gameplay:station/dough_mixer/teardown
 	function gameplay:station/frosting_mixer/teardown
+	function gameplay:station/launch_pad/teardown
 	## Ingredients
 	function gameplay:ingredient/teardown
 

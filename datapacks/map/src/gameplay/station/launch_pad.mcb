@@ -1,0 +1,16 @@
+function setup {
+	execute positioned 1.0 0 11.0 rotated 0 0 run function pspp:station/launch_pad/summon {args:{animation: 'idle'}}
+}
+
+function teardown {
+	function pspp:station/launch_pad/remove/all
+}
+
+
+function on_launch_start {
+	execute as 0b20fc4d-3879-4fe8-80bc-fa20d1e1ba9c run function gameplay:tray_drop_point/hide
+}
+
+function on_launch_end {
+	execute as 0b20fc4d-3879-4fe8-80bc-fa20d1e1ba9c run function gameplay:tray_drop_point/show
+}

@@ -70,5 +70,12 @@
 		"position": "-14.0 1.0 8.00",
 		"rotation": "-90",
 		"uuid": "116053b3-eda9-4186-833d-aefe2239fbbe"
+	},
+	{
+		"id": "launch_pad",
+		"group": "launch_pad",
+		"position": "1.0 1 11.0",
+		"rotation": "0",
+		"uuid": "0b20fc4d-3879-4fe8-80bc-fa20d1e1ba9c"
 	}
 ]
