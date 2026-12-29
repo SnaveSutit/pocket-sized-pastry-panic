@@ -1,0 +1,6 @@
+{
+	"jump": {
+		"sounds": ["pspp:jump"],
+		"subtitle": "pspp.jump"
+	}
+}
