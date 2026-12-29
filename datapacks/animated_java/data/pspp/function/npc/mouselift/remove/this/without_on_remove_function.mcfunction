@@ -8,6 +8,6 @@ function animated_java:global/remove/entity_stack_by_uuid with storage animated_
 function animated_java:global/remove/entity_stack_by_uuid with storage animated_java:temp entry.data.locators.seat
 data modify storage animated_java:temp args.uuid set from storage animated_java:temp entry.data.uuids_by_name.hitbox
 function animated_java:global/remove/entity_stack_by_uuid with storage animated_java:temp args
-execute unless data storage animated_java:temp {entry:{data:{rig_hash: 'dbb4a5934006e20103f6317994104d0a33c1b8b65aa40691d4b5a6543e170627'}}} run function animated_java:global/remove/outdated_rig
+execute unless data storage animated_java:temp {entry:{data:{rig_hash: '7177df06b3ed7b66453be9d1dfe1cd31d5b49104ac1ce1a6205df8eef428995c'}}} run function animated_java:global/remove/outdated_rig
 function pspp:npc/mouselift/remove/this/zzz/0 with storage animated_java:temp entry.data.uuids_by_name
 function animated_java:global/remove/entity_stack

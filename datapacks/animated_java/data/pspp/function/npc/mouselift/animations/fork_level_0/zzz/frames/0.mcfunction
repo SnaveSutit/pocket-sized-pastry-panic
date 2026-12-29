@@ -15,7 +15,7 @@ $execute as $(tail_1) run function pspp:npc/mouselift/animations/fork_level_0/zz
 $execute as $(tail_2) run function pspp:npc/mouselift/animations/fork_level_0/zzz/frames/0_bones_3
 $execute as $(tail_3) run function pspp:npc/mouselift/animations/fork_level_0/zzz/frames/0_bones_3
 $execute as $(fork) run function pspp:npc/mouselift/animations/fork_level_0/zzz/frames/0_bones_3
-data modify storage animated_java:temp entry.data merge value {"locators":{"fork_mount":{"px":0,"py":1.5625,"pz":4,"ry":0,"rx":0},"seat":{"px":0,"py":3,"pz":0.5,"ry":0,"rx":0}},"interactions":{"hitbox":{"px":0,"py":-0.375,"pz":0,"ry":0,"rx":0}}}
+data modify storage animated_java:temp entry.data merge value {"locators":{"fork_mount":{"px":0,"py":1.1875,"pz":4,"ry":0,"rx":0},"seat":{"px":0,"py":3,"pz":0.5,"ry":0,"rx":0}},"interactions":{"hitbox":{"px":0,"py":-0.375,"pz":0,"ry":0,"rx":0}}}
 # Data Manager: Prepare for Read / Write
 execute store result storage animated_java:temp args.id int 1 run scoreboard players get @s aj.id
 # Data Manager: Write

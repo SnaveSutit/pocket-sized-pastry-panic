@@ -1,14 +1,21 @@
 {
 	"meta": {
 		"format": "animated-java:format/blueprint",
-		"format_version": "1.11.0",
+		"format_version": "1.12.0",
 		"uuid": "f97c135d-48f1-448c-2416-37c787a04cc2",
-		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\npc\\helper_mice.ajblueprint",
+		"save_location": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/blueprints/npc/helper_mice.ajblueprint",
 		"last_used_blueprint_id": ""
 	},
 	"resolution": {
 		"width": 64,
 		"height": 64
+	},
+	"blueprint_settings": {
+		"blueprint_id": "pspp:npc/helper_mice",
+		"target_minecraft_version": "26.3",
+		"resource_pack": "../../resources",
+		"preview_resource_packs": [],
+		"data_pack": "../../datapacks/animated_java"
 	},
 	"elements": [
 		{
@@ -932,6 +939,7 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
+			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,
@@ -968,6 +976,7 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
+			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,

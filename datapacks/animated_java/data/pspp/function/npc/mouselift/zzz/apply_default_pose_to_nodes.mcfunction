@@ -14,4 +14,4 @@ $data merge entity $(leg_left_4) { transformation: [-1f,0f,0f,1.3125f,0f,1f,0f,0
 $data merge entity $(tail_1) { transformation: [-1.2795f,0f,0f,0f,0f,1.2795f,0f,1.875f,0f,0f,-1.2795f,-2.1562f,0f,0f,0f,1f], start_interpolation: 0 }
 $data merge entity $(tail_2) { transformation: [-1f,0f,0f,0f,0f,1f,0f,1.6875f,0f,0f,-1f,-3.8437f,0f,0f,0f,1f], start_interpolation: 0 }
 $data merge entity $(tail_3) { transformation: [-1f,0f,0f,0f,0f,1f,0f,1.7813f,0f,0f,-1f,-5.1562f,0f,0f,0f,1f], start_interpolation: 0 }
-$data merge entity $(fork) { transformation: [-2.625f,0f,0f,0f,0f,2.625f,0f,3.0375f,0f,0f,-2.625f,0.75f,0f,0f,0f,1f], start_interpolation: 0 }
+$data merge entity $(fork) { transformation: [-2.7917f,0f,0f,0f,0f,2.7917f,0f,3.0375f,0f,0f,-2.7917f,0.75f,0f,0f,0f,1f], start_interpolation: 0 }

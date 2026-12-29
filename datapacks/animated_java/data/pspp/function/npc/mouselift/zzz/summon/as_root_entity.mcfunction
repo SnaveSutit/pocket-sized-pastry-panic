@@ -13,7 +13,7 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "pspp:npc/mouselift"
-data modify storage animated_java:temp entry.data.rig_hash set value "dbb4a5934006e20103f6317994104d0a33c1b8b65aa40691d4b5a6543e170627"
+data modify storage animated_java:temp entry.data.rig_hash set value "7177df06b3ed7b66453be9d1dfe1cd31d5b49104ac1ce1a6205df8eef428995c"
 tp @s ~ ~ ~ ~ ~
 summon minecraft:interaction ^0 ^0 ^0 { Tags:["aj.global.bone.root.child","aj.global.bone.root.child.interaction","aj.global.bone.root.decendant","aj.global.bone.root.decendant.interaction","aj.global.bone.root.tree","aj.global.entity","aj.global.interaction","aj.global.node","aj.global.node.hitbox","aj.new","pspp.npc.mouselift.bone.root.child","pspp.npc.mouselift.bone.root.child.interaction","pspp.npc.mouselift.bone.root.decendant","pspp.npc.mouselift.bone.root.decendant.interaction","pspp.npc.mouselift.bone.root.tree","pspp.npc.mouselift.entity","pspp.npc.mouselift.interaction","pspp.npc.mouselift.interaction.hitbox","pspp.npc.mouselift.node","pspp.npc.mouselift.node.hitbox"], response: true, width: 4.4375f, height: 6f, }
 execute as @n[ type=minecraft:interaction, tag=pspp.npc.mouselift.interaction.hitbox, tag=aj.new, distance=..1 ] run function pspp:npc/mouselift/zzz/summon/as_interaction/hitbox
