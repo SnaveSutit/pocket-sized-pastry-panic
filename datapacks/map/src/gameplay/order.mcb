@@ -1,0 +1,55 @@
+import /execute.mcbt
+import /score.mcbt
+
+# Example order:
+# {type: ''}
+
+function setup {
+	data modify storage pspp:order orders set value []
+
+	positioned -4.75 26.5625 -10.375 rotated 90 0 run function ./summon_order_marker
+	positioned -3.9375 25.5625 -4.0625 rotated 45 0 run function ./summon_order_marker
+	positioned 6.75 26.5625 -9.0 rotated -90 0 run function ./summon_order_marker
+}
+
+function teardown {
+	function pspp:order/label/remove/all
+	function pspp:order/row/remove/all
+	function pspp:order/bottom/remove/all
+
+	kill @e[tag=pspp.order_marker]
+}
+
+function summon_order_marker {
+	execute summon marker run {
+		tag @s add pspp.order_marker
+		tp @s ~ ~ ~ ~ ~
+	}
+}
+
+
+IF (config.dev) {
+	dir debug {
+		function fill_orders {
+			as @e[type=marker,tag=pspp.order_marker] at @s positioned ~ ~-3 ~ {
+				data modify storage pspp:order this set value {type: loaf}
+				function ../display_order
+			}
+		}
+	}
+}
+
+
+#> Expects to be run as and at an order marker, and for `pspp:order this` to be set to the order being displayed
+function display_order {
+	execute if data storage pspp:order {this:{type: loaf}} run return run function ./display_order/loaf
+}
+
+
+dir display_order {
+	function loaf {
+		function pspp:order/label/summon {args:{}}
+		positioned ~ ~-1 ~ run function pspp:order/row/summon {args:{texture_slots:{task: task_dough, flavor: flavor_plain}}}
+		positioned ~ ~-2 ~ run function pspp:order/row/summon {args:{texture_slots:{task: task_sprinkles, flavor: flavor_plain}}}
+	}
+}

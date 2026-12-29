@@ -94,6 +94,7 @@ function setup {
 	## External Setup
 	function gameplay:tray_drop_point/setup
 	function gameplay:mouselift/setup
+	function gameplay:order/setup
 
 	## Stations
 	function gameplay:station/cutting_board/setup
@@ -103,6 +104,9 @@ function setup {
 
 	## Ingredients
 	function gameplay:ingredient/setup
+
+	# The clock
+	function prop:clock/setup
 
 	# Decorations
 	summon minecraft:item_display 21.9375 30.5 -28.1875 {Tags:[pspp.decoration],view_range: 4, width: 10f, height: 10f ,item: {components: {"minecraft:custom_data": {model_browser_data: 1b}, "minecraft:equippable": {slot: "head"}, "minecraft:item_model": "pspp:prop/crate", "minecraft:item_name": "Crate"}, count: 1, id: "minecraft:iron_nugget"}, transformation: {left_rotation: [0.0f, 0.8571673f, 0.0f, -0.5150381f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [10.000005f, 10.000002f, 10.000005f], translation: [0.0f, 0.0f, 0.0f]}}
@@ -128,6 +132,13 @@ function setup {
 	summon minecraft:item_display -18.75 40.5625 -27.625 {Tags:[pspp.decoration],view_range: 4, width: 10f, height: 10f ,item: {components: {"minecraft:custom_data": {model_browser_data: 1b}, "minecraft:equippable": {slot: "head"}, "minecraft:item_model": "pspp:prop/rag", "minecraft:item_name": "Rag"}, count: 1, id: "minecraft:iron_nugget"}, transformation: {left_rotation: [0.0f, 0.27563736f, 0.0f, 0.96126175f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [8.0f, 8.000002f, 8.0f], translation: [0.0f, 0.0f, 0.0f]}}
 	summon minecraft:item_display -19.875 30.5 -28.3125 {Tags:[pspp.decoration],view_range: 4, width: 10f, height: 10f ,item: {components: {"minecraft:custom_data": {model_browser_data: 1b}, "minecraft:equippable": {slot: "head"}, "minecraft:item_model": "pspp:prop/crate", "minecraft:item_name": "Crate"}, count: 1, id: "minecraft:iron_nugget"}, transformation: {left_rotation: [0.0f, -0.48480967f, 0.0f, 0.8746198f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [10.0f, 9.999999f, 10.0f], translation: [0.0f, 0.0f, 0.0f]}}
 	summon minecraft:item_display 28.5 28.6875 10.6875 {Tags:[pspp.decoration],view_range: 4, width: 10f, height: 10f ,item: {components: {"minecraft:custom_data": {model_browser_data: 1b}, "minecraft:equippable": {slot: "head"}, "minecraft:item_model": "pspp:prop/rolling_pin", "minecraft:item_name": "Rolling Pin"}, count: 1, id: "minecraft:iron_nugget"}, transformation: {left_rotation: [0.0f, -0.2672384f, 0.0f, 0.9636305f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [10.000004f, 10.000001f, 10.000005f], translation: [0.0f, 0.0f, 0.0f]}}
+	summon minecraft:item_display -25.25 31.1875 -6.375 {Tags:[pspp.decoration],view_range: 4, width: 10f, height: 10f ,item: {components: {"minecraft:custom_data": {model_browser_data: 1b}, "minecraft:equippable": {slot: "head"}, "minecraft:item_model": "pspp:prop/plate_stack/2", "minecraft:item_name": "2"}, count: 1, id: "minecraft:iron_nugget"}, transformation: {left_rotation: [0.0f, 0.0f, 0.0f, 1.0f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [6.0f, 6.0f, 6.0f], translation: [0.0f, 0.0f, 0.0f]}}
+	summon minecraft:item_display -24.9375 31.1875 -15.75 {Tags:[pspp.decoration],view_range: 4, width: 10f, height: 10f ,item: {components: {"minecraft:custom_data": {model_browser_data: 1b}, "minecraft:equippable": {slot: "head"}, "minecraft:item_model": "pspp:prop/plate_stack/1", "minecraft:item_name": "1"}, count: 1, id: "minecraft:iron_nugget"}, transformation: {left_rotation: [0.0f, 0.0f, 0.0f, 1.0f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [6.0f, 6.0f, 6.0f], translation: [0.0f, 0.0f, 0.0f]}}
+	summon minecraft:item_display 27.5625 31.1875 -16.375 {Tags:[pspp.decoration],view_range: 4, width: 10f, height: 10f ,item: {components: {"minecraft:custom_data": {model_browser_data: 1b}, "minecraft:equippable": {slot: "head"}, "minecraft:item_model": "pspp:prop/plate_stack/3", "minecraft:item_name": "3"}, count: 1, id: "minecraft:iron_nugget"}, transformation: {left_rotation: [0.0f, 0.0f, 0.0f, 1.0f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [6.0f, 6.0f, 6.0f], translation: [0.0f, 0.0f, 0.0f]}}
+	summon minecraft:item_display 30.9375 22.0625 1.0 {Tags:[pspp.decoration],view_range: 4, width: 10f, height: 10f ,item: {components: {"minecraft:custom_data": {model_browser_data: 1b}, "minecraft:equippable": {slot: "head"}, "minecraft:item_model": "pspp:prop/rag", "minecraft:item_name": "Rag"}, count: 1, id: "minecraft:iron_nugget"}, transformation: {left_rotation: [0.0f, -0.7071068f, 0.0f, 0.7071068f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [7.9999995f, 8.000001f, 7.9999995f], translation: [0.0f, 0.0f, 0.0f]}}
+
+	# Roof planks
+	summon minecraft:item_display 1.0 80.9375 1.0 {Tags:[pspp.decoration],view_range: 4, width: 10f, height: 10f ,item: {components: {"minecraft:custom_data": {model_browser_data: 1b}, "minecraft:equippable": {slot: "head"}, "minecraft:item_model": "pspp:prop/ceiling", "minecraft:item_name": "Ceiling"}, count: 3, id: "minecraft:iron_nugget"}, transformation: {left_rotation: [0.0f, 0.0f, 0.0f, 1.0f], right_rotation: [0.0f, 0.0f, 0.0f, 1.0f], scale: [4.0f, 4.0f, 4.0f], translation: [0.0f, 0.0f, 0.0f]}, view_range: 2.0f}
 
 	# Run last
 	set #map.is_setup v 1
@@ -142,6 +153,7 @@ function teardown {
 	## Misc
 	function gameplay:tray_drop_point/teardown
 	function gameplay:mouselift/teardown
+	function gameplay:order/teardown
 	## Stations
 	function gameplay:station/cutting_board/teardown
 	function gameplay:station/dough_mixer/teardown
@@ -149,6 +161,9 @@ function teardown {
 	function gameplay:station/launch_pad/teardown
 	## Ingredients
 	function gameplay:ingredient/teardown
+
+	# The clock
+	function prop:clock/teardown
 
 	kill @e[type=item_display,tag=pspp.fade]
 	kill @e[type=item_display,tag=pspp.decoration]

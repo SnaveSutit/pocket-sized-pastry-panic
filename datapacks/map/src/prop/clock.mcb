@@ -1,0 +1,11 @@
+function setup {
+	execute positioned 1.0 38 -25.0 rotated 0 0 run function pspp:prop/clock/summon {args:{animation: 'tick_tock', start_animation: true}}
+}
+
+function teardown {
+	function pspp:prop/clock/remove/all
+}
+
+clock progress_time 10s {
+	execute as @e[type=item_display,tag=pspp.prop.clock.root,limit=1] run function pspp:prop/clock/animations/time/resume
+}

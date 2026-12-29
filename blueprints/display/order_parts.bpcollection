@@ -1,0 +1,16 @@
+{
+	"format_version": 1,
+	"uuid": "a51ff9cb-5898-0148-fea7-bc2882b8bc4b",
+	"settings": {
+		"target_minecraft_version": "26.3",
+		"resource_pack_export_mode": "folder",
+		"data_pack_export_mode": "folder",
+		"resource_pack": "../../resources",
+		"data_pack": "../../datapacks/animated_java"
+	},
+	"blueprints": [
+		"./order_label.ajblueprint",
+		"./order_row.ajblueprint",
+		"./order_bottom.ajblueprint"
+	]
+}

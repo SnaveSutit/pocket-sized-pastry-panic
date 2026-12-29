@@ -1,19 +1,23 @@
 {
 	"meta": {
 		"format": "animated-java:format/blueprint",
-		"format_version": "1.11.0",
-		"uuid": "cddf9f52-3201-bfae-0343-5188c86e45f0",
-		"save_location": "C:\\Users\\User\\Desktop\\projects\\github\\pocket-sized-pastry-panic\\blueprints\\display\\order_bottom.ajblueprint",
-		"last_used_blueprint_id": ""
+		"format_version": "1.12.0",
+		"uuid": "c5d2b987-20d8-32c1-35c0-8ebb9c6885ae",
+		"save_location": "/var/mnt/ssd2/repos/snavesutit/pocket-sized-pastry-panic/blueprints/display/order_bottom.ajblueprint",
+		"last_used_blueprint_id": "pspp:order/bottom"
 	},
 	"resolution": {
 		"width": 64,
 		"height": 64
 	},
 	"blueprint_settings": {
-		"blueprint_id": "pspp:order_bottom",
+		"blueprint_id": "pspp:order/bottom",
+		"collection": "./order_parts.bpcollection",
+		"target_minecraft_version": "26.3",
 		"resource_pack": "../../resources",
-		"data_pack": "../../datapacks/animated_java"
+		"preview_resource_packs": [],
+		"data_pack": "../../datapacks/animated_java",
+		"auto_update_rig_orientation": false
 	},
 	"elements": [
 		{
@@ -27,11 +31,11 @@
 			"export": true,
 			"scope": 0,
 			"allow_mirror_modeling": true,
-			"from": [-32, -6, 0],
-			"to": [32, 0, 0],
+			"from": [-32, 10, 0],
+			"to": [32, 16, 0],
 			"autouv": 0,
 			"color": 4,
-			"origin": [0, 0, 0],
+			"origin": [0, 16, 0],
 			"faces": {
 				"north": {
 					"uv": [0, 6, 64, 0],
@@ -75,7 +79,7 @@
 				"properties": {},
 				"temp_data": {}
 			},
-			"origin": [0, 0, 0],
+			"origin": [0, 16, 0],
 			"rotation": [0, 0, 0],
 			"color": 0,
 			"onSummonFunction": "",
@@ -132,6 +136,7 @@
 			"frame_order": "",
 			"frame_interpolate": false,
 			"palette_generated": {},
+			"palette_strip": {},
 			"is_texture_slot": false,
 			"slot_textures": [],
 			"visible": true,

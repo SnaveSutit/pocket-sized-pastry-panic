@@ -1,0 +1,62 @@
+enum (string) PastryType {
+	Loaf = "loaf",
+	Donut = "donut",
+	Pie = "pie",
+	Tart = "tart",
+	Croissant = "croissant",
+	Cookie = "cookie"
+}
+
+enum (string) Flavor {
+	Vanilla = "vanilla",
+	Chocolate = "chocolate",
+	Strawberry = "strawberry",
+	Lemon = "lemon",
+	Carrot = "carrot"
+}
+
+dispatch pspp:order[loaf] to struct LoafOrder {
+	powdered_sugar?: boolean
+}
+
+dispatch pspp:order[croissant] to struct CroissantOrder {
+	dough: Flavor,
+	powdered_sugar?: boolean,
+	garnish?: Flavor
+}
+
+dispatch pspp:order[donut] to struct DonutOrder {
+	dough: Flavor,
+	powdered_sugar?: boolean,
+	frosting?: Flavor,
+	sprinkles?: Flavor
+}
+
+dispatch pspp:order[pie] to struct PieOrder {
+	filling?: Flavor
+}
+
+dispatch pspp:order[tart] to struct TartOrder {
+	filling?: Flavor,
+	frosting?: Flavor,
+	garnish?: Flavor
+}
+
+dispatch pspp:order[cookie] to struct CookieOrder {
+	/// "Chips" flavor for cookies
+	filling?: Flavor,
+	frosting?: Flavor,
+	sprinkles?: Flavor
+}
+
+struct Order {
+	type: PastryType,
+	...pspp:order[[type]]
+}
+
+dispatch minecraft:storage[pspp:order] to struct OrderStorage {
+	orders: [Order],
+	this?: Order
+}
+
+
