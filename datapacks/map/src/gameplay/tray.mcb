@@ -1,0 +1,29 @@
+import /execute.mcbt
+import /score.mcbt
+
+
+function setup {
+	# FIXME: This setup will need to change based on which pastries are available to make.
+	execute positioned -22 4 8.0 rotated 90 0 run function pspp:tray/summon {args:{texture_slots:{tray: tray_loaf}}}
+	execute positioned -22 4 1.0 rotated 90 0 run function pspp:tray/summon {args:{texture_slots:{tray: tray_donut}}}
+	execute positioned -22 4 -6.0 rotated 90 0 run function pspp:tray/summon {args:{texture_slots:{tray: tray_pie}}}
+
+	execute positioned -22 6 8.0 rotated 90 0 run function pspp:tray/summon {args:{texture_slots:{tray: tray_tart}}}
+	execute positioned -22 6 1.0 rotated 90 0 run function pspp:tray/summon {args:{texture_slots:{tray: tray_croissant}}}
+	execute positioned -22 6 -6.0 rotated 90 0 run function pspp:tray/summon {args:{texture_slots:{tray: tray_cookie}}}
+}
+
+function teardown {
+	function pspp:tray/remove/all
+}
+
+
+# Expects to be run as the entity which the nearest tray should be mounted upon.
+function mount_nearest {
+	tag @s add pspp.tray.mount
+	as @e[type=minecraft:item_display,tag=pspp.tray.root,distance=..1,limit=1] run {
+		ride @s dismount
+		ride @s mount @e[type=minecraft:item_display,tag=pspp.tray.mount,distance=..2,limit=1]
+	}
+	tag @s remove pspp.tray.mount
+}

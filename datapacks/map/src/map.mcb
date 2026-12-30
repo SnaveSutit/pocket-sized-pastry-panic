@@ -95,6 +95,7 @@ function setup {
 	function gameplay:tray_drop_point/setup
 	function gameplay:mouselift/setup
 	function gameplay:order/setup
+	function gameplay:tray/setup
 
 	## Stations
 	function gameplay:station/cutting_board/setup
@@ -154,6 +155,7 @@ function teardown {
 	function gameplay:tray_drop_point/teardown
 	function gameplay:mouselift/teardown
 	function gameplay:order/teardown
+	function gameplay:tray/teardown
 	## Stations
 	function gameplay:station/cutting_board/teardown
 	function gameplay:station/dough_mixer/teardown

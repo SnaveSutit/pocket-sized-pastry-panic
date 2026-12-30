@@ -134,16 +134,30 @@ function on_interact {
 	execute on target if predicate gameplay:mouselift/riding_mouselift run set #check v 1
 	if score #check v matches 0 run {
 		function animated_java:global/as_root { \
-			command:'function pspp:npc/mouselift/as_locator {name: seat, command: "function gameplay:mouselift/mount"}'}
+			command:'function pspp:npc/mouselift/as_locator {name: seat, command: "function gameplay:mouselift/mount"}' \
+		}
 	}
 	if score #check v matches 1 run {
-		say riding
+		function animated_java:global/as_root { \
+			command: 'function pspp:npc/mouselift/as_at_locator {name: fork_mount, command:"function gameplay:mouselift/on_rider_interact_as_at_fork_mount"}' \
+		}
 	}
 
 	execute on target run tag @s remove pspp.mouselift.interacted
 }
 
 function on_attack {
+}
+
+function on_rider_interact_as_at_fork_mount {
+	on passengers if entity @s run return run {
+		say has cargo, attempt dismount
+		ride @s dismount
+		at @s run function gameplay:tray_drop_point/mount_on_nearest
+	}
+
+	say has no cargo, attempt mount nearby cargo.
+	function gameplay:tray/mount_nearest
 }
 
 ## Expects to be run as the seat locator

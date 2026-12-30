@@ -44,11 +44,31 @@ function teardown {
 }
 
 
+clock update 10t {
+	as @e[type=item_display,tag=pspp.tray_drop_point,tag=!pspp.tray_drop_point.hidden] {
+		set #check v 0
+		on passengers run set #check v 1
+		if score #check v matches 1 run {
+			function ./hide
+			tag @s add pspp.tray_drop_point.hidden
+		}
+	}
+	as @e[type=item_display,tag=pspp.tray_drop_point,tag=pspp.tray_drop_point.hidden] {
+		set #check v 0
+		on passengers run set #check v 1
+		if score #check v matches 0 run {
+			function ./show
+			tag @s remove pspp.tray_drop_point.hidden
+		}
+	}
+}
+
+
 ## Mounts the executing entity on the nearest tray drop point
 function mount_on_nearest {
 	on vehicle run return 0
 
-	positioned ~-3 ~-0.01 ~-3 run \
+	positioned ~-3 ~-0.5 ~-3 run \
 		ride @s mount @n[type=item_display,tag=pspp.tray_drop_point,dx=5,dy=0,dz=5]
 
 	on vehicle on passengers run \
