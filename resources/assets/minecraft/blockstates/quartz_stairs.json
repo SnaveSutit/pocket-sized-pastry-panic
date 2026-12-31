@@ -1,0 +1,469 @@
+{
+    "multipart": [
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/base/1a",
+                    "y": 0
+                },
+                {
+                    "model": "pspp:block/tile/stone/base/1b",
+                    "y": 0
+                },
+                {
+                    "model": "pspp:block/tile/stone/base/1c",
+                    "y": 0
+                }
+                
+            ],
+            "when": {
+                "facing": "north"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/base/1a",
+                    "y": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/base/1b",
+                    "y": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/base/1c",
+                    "y": 90
+                }
+                
+            ],
+            "when": {
+                "facing": "east"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/base/1a",
+                    "y": 180
+                },
+                {
+                    "model": "pspp:block/tile/stone/base/1b",
+                    "y": 180
+                },
+                {
+                    "model": "pspp:block/tile/stone/base/1c",
+                    "y": 180
+                }
+                
+            ],
+            "when": {
+                "facing": "south"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/base/1a",
+                    "y": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/base/1b",
+                    "y": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/base/1c",
+                    "y": 270
+                }
+                
+            ],
+            "when": {
+                "facing": "west"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "z": 0
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "z": 0
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "z": 0
+                }
+                
+            ],
+            "when": {
+                "facing": "north",
+                "half": "bottom",
+                "shape": "inner_left"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "z": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "z": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "z": 90
+                }
+                
+            ],
+            "when": {
+                "facing": "north",
+                "half": "top",
+                "shape": "inner_left"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "z": 180
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "z": 180
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "z": 180
+                }
+                
+            ],
+            "when": {
+                "facing": "north",
+                "half": "top",
+                "shape": "inner_right"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "z": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "z": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "z": 270
+                }
+                
+            ],
+            "when": {
+                "facing": "north",
+                "half": "bottom",
+                "shape": "inner_right"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "x": 0,
+                    "y": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "x": 0,
+                    "y": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "x": 0,
+                    "y": 90
+                }
+                
+            ],
+            "when": {
+                "facing": "east",
+                "half": "bottom",
+                "shape": "inner_left"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "x": 270,
+                    "z": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "x": 270,
+                    "z": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "x": 270,
+                    "z": 90
+                }
+                
+            ],
+            "when": {
+                "facing": "east",
+                "half": "top",
+                "shape": "inner_left"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "x": 180,
+                    "y": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "x": 180,
+                    "y": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "x": 180,
+                    "y": 270
+                }
+                
+            ],
+            "when": {
+                "facing": "east",
+                "half": "top",
+                "shape": "inner_right"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "x": 90,
+                    "z": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "x": 90,
+                    "z": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "x": 90,
+                    "z": 270
+                }
+                
+            ],
+            "when": {
+                "facing": "east",
+                "half": "bottom",
+                "shape": "inner_right"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "x": 0,
+                    "y": 180
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "x": 0,
+                    "y": 180
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "x": 0,
+                    "y": 180
+                }
+                
+            ],
+            "when": {
+                "facing": "south",
+                "half": "bottom",
+                "shape": "inner_left"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "y": 180,
+                    "z": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "y": 180,
+                    "z": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "y": 180,
+                    "z": 270
+                }
+                
+            ],
+            "when": {
+                "facing": "south",
+                "half": "top",
+                "shape": "inner_left"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "x": 180
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "x": 180
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "x": 180
+                }
+                
+            ],
+            "when": {
+                "facing": "south",
+                "half": "top",
+                "shape": "inner_right"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "y": 180,
+                    "z": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "y": 180,
+                    "z": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "y": 180,
+                    "z": 90
+                }
+                
+            ],
+            "when": {
+                "facing": "south",
+                "half": "bottom",
+                "shape": "inner_right"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "x": 0,
+                    "y": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "x": 0,
+                    "y": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "x": 0,
+                    "y": 270
+                }
+                
+            ],
+            "when": {
+                "facing": "west",
+                "half": "bottom",
+                "shape": "inner_left"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "x": 90,
+                    "z": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "x": 90,
+                    "z": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "x": 90,
+                    "z": 90
+                }
+                
+            ],
+            "when": {
+                "facing": "west",
+                "half": "top",
+                "shape": "inner_left"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "x": 180,
+                    "y": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "x": 180,
+                    "y": 90
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "x": 180,
+                    "y": 90
+                }
+                
+            ],
+            "when": {
+                "facing": "west",
+                "half": "top",
+                "shape": "inner_right"
+            }
+        },
+        {
+            "apply": [
+                {
+                    "model": "pspp:block/tile/stone/edge/1a",
+                    "x": 270,
+                    "z": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1b",
+                    "x": 270,
+                    "z": 270
+                },
+                {
+                    "model": "pspp:block/tile/stone/edge/1c",
+                    "x": 270,
+                    "z": 270
+                }
+                
+            ],
+            "when": {
+                "facing": "west",
+                "half": "bottom",
+                "shape": "inner_right"
+            }
+        }
+    ]
+}
