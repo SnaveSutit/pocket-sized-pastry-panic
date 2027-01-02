@@ -243,7 +243,7 @@ data/interactions/function/left_click/do.mcfunction:730312877102ab93e67d49fd644e
 data/map/function/zzz/0.mcfunction:ca58748a1a1becfac1896a0239839bc707bb9c0a
 data/map/function/load.mcfunction:be0148c1bfdd7ff93860a9524aabb0301ec8a290
 data/map/function/is_world_loaded.mcfunction:bd7a467a3927f82cafb452555b0d579c33484a9b
-data/map/function/setup.mcfunction:f9fba89e20d9628ec28f8925848c1f23677c6d66
+data/map/function/setup.mcfunction:509b5f91ee910acb70fd323971845e6ceb1c9daa
 data/map/function/teardown.mcfunction:1012dc005f0348e50d4b98383966a8f2bcd081fd
 data/map/function/show_managed_entities.mcfunction:0726bdb527671a20836cdab47ecb30f06d8e75f3
 data/map/function/reset.mcfunction:bb7f1a7b9eb7a96efaa9a818524b6ced3e9b3f93
